@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/jquery-ui.css">
+</head>
+
+<body>
+	<div class="wrap">
+		<!------------------ header01 ------------------>
+		<header class="header01">
+			<h1 class="top_logo">
+				개인정보 수정
+			</h1><!-- top_logo -->
+			<div class="side_wrap">
+				<a href="App_Personal_010.html" class="btn_sidemenu"><span class="blind">이전메뉴로 가기</span></a>
+			</div><!-- side_wrap -->
+		</header><!-- header01 -->
+		<!------------------ //header01 ------------------>
+		<hr />
+
+		<form action="#">
+			<fieldset class="srch">
+				<legend>개인정보 수정</legend>
+				<!------------------ content ------------------>
+				<section class="content">
+					<div class="cont">
+						<article class="write_lst_cont">
+							<div class="write_bx">
+								<h3 class="write_tit">회원 계정 정보</h3>
+								<ul class="write_lst">
+									<li>
+										<div class="form_input_bx">
+											<strong class="write_lst_tit">아이디</strong>
+											<div class="txt_info_bx">
+												abc@naver.com
+											</div>
+										</div><!-- form_input_bx -->
+									</li>
+									<li>
+										<div class="form_input_bx">
+											<label for="id_pw" class="write_lst_tit">비밀번호 변경</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+											<div class="form_input">
+												<!-- 인풋박스 활성화시에 class명 .input_type에 class명 hover 삽입 -->
+												<span class="input_type hover">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="id_pw" value="1234" type="password" placeholder="비밀번호 8~16자리 영문,숫자 포함"/>
+												</span>
+												<span class="form_info_txt">비밀번호 8~16자리 영문,숫자 포함</span>
+											</div><!-- form_input -->
+										</div><!-- form_input_bx -->
+									</li>
+									<li>
+										<div class="form_input_bx">
+											<label for="id_pw01" class="write_lst_tit">비밀번호확인</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+											<div class="form_input">
+												<!-- 인풋박스 활성화시에 class명 .input_type에 class명 hover 삽입 -->
+												<span class="input_type hover">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="id_pw01" value="1234" type="password" placeholder="비밀번호 확인"/>
+												</span>
+												<span class="form_info_txt">비밀번호가 일치하지 않습니다.</span>
+											</div><!-- form_input -->
+										</div><!-- form_input_bx -->
+									</li>
+								</ul><!-- write_lst -->
+							</div><!-- write_bx -->
+							<div class="write_bx">
+								<h3 class="write_tit">개인 정보</h3>
+								<ul class="write_lst">
+									<li>
+										<div class="form_input_bx">
+											<strong class="write_lst_tit">이름</strong>
+											<div class="txt_info_bx">
+												홍길동
+											</div>
+										</div><!-- form_input_bx -->
+									</li>
+									<li class="btn_nm_li">
+										<div class="form_input_bx">
+											<label for="id_phone" class="write_lst_tit">휴대폰 번호</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+											<div class="form_input">
+												<div class="btn_form_bx">
+													<span class="input_type">
+														<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+														<input id="id_phone" type="text" placeholder="‘ - ‘없이 입력"/>
+													</span>
+													<a href="javascript:;" class="btn_gray btn_form">인증번호 발송</a>
+												</div>
+												<div class="btn_form_bx">
+													<span class="input_type">
+														<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+														<input id="" type="text" placeholder="인증번호 입력"/>
+													</span>
+													<a href="javascript:;" class="btn_black01 btn_form">확인</a>
+												</div>
+												<!-- 인증번호 발송 남은시간/인증완료 영역 -->
+												<span class="phone_result_bx">
+													<!-- 남은시간 -->
+													<span class="red_txt">남은시간 : 04:59</span>
+													<!-- //남은시간 -->
+													<!-- 인증완료 -->
+													<!--
+													<span class="blue_txt">인증완료</span>
+													-->
+													<!-- //인증완료 -->
+												</span><!-- phone_result_bx -->
+												<!-- //인증번호 발송 남은시간/인증완료 영역 -->
+											</div><!-- form_input -->
+										</div><!-- form_input_bx -->
+									</li><!-- form_input_bx -->
+									<li class="btn_add_li">
+										<div class="form_input_bx">
+											<strong class="write_lst_tit">주소</strong>
+											<div class="form_input">
+												<div class="btn_form_bx">
+													<div class="txt_info_bx">
+														(12345)
+													</div>
+													</span>
+													<a href="javascript:;" class="btn_gray btn_form">주소검색</a>
+												</div>
+												<div class="write_add_txt">
+													<span class="add_txt">경기도 용인시 수지구 영동2로 251</span>
+													<span class="view_add_txt">영동 수지아파트 100동 901호</span>
+												</div><!-- write_add_txt -->
+											</div><!-- form_input -->
+										</div><!-- form_input_bx -->
+									</li><!-- form_input_bx -->
+								</ul><!-- write_lst -->
+							</div><!-- write_bx -->
+							<div class="write_bx">
+								<h3 class="write_tit">수신동의</h3>
+								<div class="send_terms_bx">
+									<div class="top_terms_bx">
+										<label class="check_type">
+											<input id="" value="" type="checkbox" class="all_check_bx"/>
+											<span class="txt">이벤트 광고 정보 알림 동의</span>
+										</label> 
+									</div><!-- top_terms_bx -->
+									<p class="send_terms_txt">수신동의를 하시면 국선생에서 제공하는 다양한 할인 혜택과 이벤트, 신상품 등의 정보를 만나실 수 있습니다.</p>
+									<p class="red_txt">주문 및 배송관련 SMS는 수신동의와 상관없이 자동 발송됩니다.</p>
+								</div><!-- send_terms_bx -->
+							</div><!-- write_bx -->
+							<div class="write_bx">
+								<h3 class="write_tit">회원탈퇴</h3>
+								<div class="withdrawal_bx">
+									<p class="withdrwal_txt">
+										국선생 서비스의 회원탈퇴를 하시면 국선생에서 <br />
+										제공하는 서비스를 이용하실 수 없습니다. <br /> 
+										회원탈퇴를 진행하시려면 하단의 회원탈퇴 버튼을 눌러주세요.
+									</p><!-- withdrwal_txt -->
+									<a href="javascript:;" class="btn_white04">회원탈퇴하기</a>
+								</div><!-- withdrawal_bx -->
+							</div><!-- write_bx -->
+							<div class="write_bx">
+								<a href="App_MyPage_010.html" class="btn_black">수정완료</a>
+							</div><!-- write_bx -->
+						</article><!-- write_lst_cont -->
+					</div><!-- cont -->
+				</section><!-- content -->
+				<!-- 우편번호 찾기 모달팝업 -->
+				<section class="pop_layer pop_add_find">
+					<article class="pop_content">
+						<strong class="pop_tit">주소 검색</strong>
+						<div class="add_pop_cont">
+							<div class="add_srh_bx">
+								<input id="" class="add_input" type="text" placeholder="지번, 도로명, 건물명으로 검색"/>
+								<a href="javascript:;" class="btn_add_srh">검색</a>
+							</div><!-- add_srh_bx -->
+							<div class="pop_result_bx">
+								<strong class="add_tit">주소 검색 결과 <span class="blue_txt">'신도림'</span></strong>
+								<div class="add_result_lst">
+									<!-- 우편번호 검색 결과 값 -->
+									<div class="iscoll">
+										<div class="iscoll_bx">
+											<ul>
+												<li>
+													<a href="javascript:;" class="add_lnk">
+														<dl>
+															<dt>신도림</dt>
+															<dd>
+																구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+															</dd>
+														</dl>
+													</a>
+												</li>
+												<li>
+													<a href="javascript:;" class="add_lnk">
+														<dl>
+															<dt>신도림신도림신도림신</dt>
+															<dd>
+																구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+															</dd>
+														</dl>
+													</a>
+												</li>
+												<li>
+													<a href="javascript:;" class="add_lnk">
+														<dl>
+															<dt>신도림</dt>
+															<dd>
+																구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+															</dd>
+														</dl>
+													</a>
+												</li>
+												<li>
+													<a href="javascript:;" class="add_lnk">
+														<dl>
+															<dt>신도림</dt>
+															<dd>
+																구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+															</dd>
+														</dl>
+													</a>
+												</li>
+												<li>
+													<a href="javascript:;" class="add_lnk">
+														<dl>
+															<dt>신도림</dt>
+															<dd>
+																구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+															</dd>
+														</dl>
+													</a>
+												</li>
+											</ul>
+										</div><!-- iscoll_bx -->
+									</div><!-- add_result_lst -->
+									<!-- //우편번호 검색 결과 값 -->
+								</div><!-- add_result_lst -->
+							</div><!-- pop_result_bx -->
+						</div><!-- add_pop_cont -->
+						<a href="javascript:;" class="pop_close"><span class="blind">팝업닫기</span></a>
+					</article><!-- pop_content -->
+				</section><!-- pop_layer01 -->
+				<!-- //우편번호 찾기 모달팝업 -->
+				<!------------------ //content ------------------>
+			</fieldset>
+		</form>
+		<script>
+		$(function(){
+			var popAddFind = layerUI(".pop_add_find");
+			$(".btn_add_li .btn_form").click(function(){
+				popAddFind.show(); //레이어 띄움
+				$("html").bind('touchmove', function(e){e.preventDefault()});//스크롤막기
+				$("body").css("overflow-y","hidden");
+				myScroll.refresh();
+			});
+			$(".pop_layer .pop_close").click(function(){
+				popAddFind.hide(); //레이어 닫음
+				$("html").unbind('touchmove'); //스크롤 막기 해제
+				$("body").css("overflow-y","auto");
+			});
+			//우편번호 찾기 모달팝업 모달팝업
+		});
+		</script>
+	</div><!-- wrap -->
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+	<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+<style type="text/css">
+	#wrap{width: 1046px; margin: 0 auto; }
+	.q{font-size: 15px; font-weight: bold; color: #a90101; padding: 10px 0 0 0;}
+	.guide_tit{display: block; width: auto; padding: 0 0 0 10px; margin: 10px 0; height: 30px; line-height: 30px; background-color: #333; font-size: 14px; font-weight: bold; color: #fff;}
+	xmp{display: none;}
+	.lnb{position:static;}
+</style>
+</head>
+<body>
+
+<!-- wrap -->
+<div id="wrap">
+	<strong class="guide_tit">버튼타입1</strong>
+	<xmp>
+		<a href="#" class="btn_white">아이디찾기</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입2</strong>
+	<xmp>
+		<a href="#" class="btn_naver">네이버로 로그인하기</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입3</strong>
+	<xmp>
+		<a href="#" class="btn_kakao">카카오로 로그인하기</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입4</strong>
+	<xmp>
+		<a href="#" class="btn_black">로그인하기</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입5</strong>
+	<xmp>
+		<a href="#" class="btn_white01">회원가입 하기</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입4</strong>
+	<xmp>
+		<a href="javascript:;" class="btn_gray">인증번호 발송</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입5</strong>
+	<xmp>
+		<a href="javascript:;" class="btn_black01">확인</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입6</strong>
+	<xmp>
+		<a href="javascript:;" class="btn_white02">재전송 하기</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입7</strong>
+	<xmp>
+		<a href="javascript:;" class="btn_white03">장바구니 담기</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입8</strong>
+	<xmp>
+		<a href="App_Cart_010.html" class="btn_black02">바로구매</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입9</strong>
+	<xmp>
+		<a href="#" class="btn_white04">회원탈퇴하기</a>
+	</xmp>
+
+	<strong class="guide_tit">버튼타입10</strong>
+	<xmp>
+		<a href="#" class="btn_gray01">회원탈퇴하기</a>
+	</xmp>
+	<strong class="guide_tit">버튼타입11</strong>
+	<xmp>
+		<a href="#" class="btn_gray02">회원탈퇴하기</a>
+	</xmp>
+
+	<strong class="guide_tit">상세페이지에 버튼 두가지 있는경우</strong>
+	<xmp>
+		<div class="view_slide_wrap"><!-- 슬라이드 활성화시에 class명 .on삽입 -->
+			<div class="view_slide_bx">
+				<ul class="view_btn_bx">
+					<li><a href="javascript:;" class="btn_white03">장바구니 담기</a></li>
+					<li><a href="javascript:;" class="btn_black02">바로구매</a></li>
+				</ul><!-- view_btn_bx -->
+			</div><!-- view_slide_bx -->
+		</div><!-- view_slide_wrap -->
+	</xmp>
+
+	<strong class="guide_tit">상세페이지에 버튼 한개가 있는경우</strong>
+	<xmp>
+		<div class="btn_view_bx"><a href="App_Order_010.html" class="btn_black02">픽업 주문하기</a></div>
+	</xmp>
+
+
+
+
+	
+
+</div>
+<!-- //footer_wrap -->
+<script type="text/javascript">
+$(".guide_tit, .guide_tit01").each(function(){
+	var obj = $(this).next("xmp");
+	if(!obj.length) return;
+	var btn = '<p class="btn_code" style="float: right;"><a href="#" style="font-size: 13px; background-color: #666; color: #fff;">소스보기</a></p>';
+	var code = '<xmp class="code" style="display: none; overflow: hidden; overflow-x: auto; width: 100%; height: 1px; border: 1px solid #999; padding-bottom: 20px; background-color: #333; color: #fff;">'+obj.html()+'</xmp>';
+	$(this).append(btn);
+	$(this).after(code);
+	$(this).next().after(obj.html());
+});
+$(".btn_code a").click(function(){
+	var obj = $(this).parent().parent().next();
+	if(obj.is(":hidden")){
+		obj.show().height(obj[0].scrollHeight);
+	}else{
+		obj.hide();
+	}
+	return false;
+});
+</script>
+</body>
+</html>

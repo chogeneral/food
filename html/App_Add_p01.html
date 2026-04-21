@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/jquery-ui.css">
+	
+</head>
+
+<body>
+	<div class="wrap">
+		<!------------------ header01 ------------------>
+		<header class="header01">
+			<h1 class="top_logo">
+				배달신청
+			</h1><!-- top_logo -->
+			<div class="side_wrap">
+				<a href="App_Item_010.html" class="btn_sidemenu"><span class="blind">이전메뉴로 가기</span></a>
+			</div><!-- side_wrap -->
+		</header><!-- header01 -->
+		<!------------------ //header01 ------------------>
+		<hr />
+		<!------------------ content ------------------>
+		<section class="content">
+			<form action="#">
+				<fieldset class="srch">
+					<legend>배달신청</legend>
+					<ol class="view_lst_bx">
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">1. 주문 상품</h2>
+								<ul class="thum_info_lst">
+									<li>
+										<div class="thum_info_bx">
+											<img src="../images/thumnail.jpg" alt="" class="prd_img">
+											<div class="prd_rgt_bx">
+												<strong class="prd_tit">[밑반찬] 호박볶음</strong>
+												<ul class="prd_info">
+													<li>
+														<strong class="tit">수랑</strong>
+														<span class="txt">1개</span>
+													</li>
+													<li>
+														<strong class="tit">금액</strong>
+														<span class="txt red_txt">3,900원</span>
+													</li>
+												</ul><!-- prd_info -->
+											</div><!-- prd_rgt_bx -->
+										</div><!-- thum_info_bx -->
+									</li>
+									<li>
+										<div class="thum_info_bx">
+											<img src="../images/thumnail.jpg" alt="" class="prd_img">
+											<div class="prd_rgt_bx">
+												<strong class="prd_tit">[밑반찬] 호박볶음호박볶음호박볶음호박볶음호박볶음호박볶음</strong>
+												<ul class="prd_info">
+													<li>
+														<strong class="tit">수랑</strong>
+														<span class="txt">1개</span>
+													</li>
+													<li>
+														<strong class="tit">금액</strong>
+														<span class="txt red_txt">3,900원</span>
+													</li>
+												</ul><!-- prd_info -->
+											</div><!-- prd_rgt_bx -->
+										</div><!-- thum_info_bx -->
+									</li>
+								</ul><!-- thum_info_lst -->
+								<ul class="thum_info_pay">
+									<li>
+										<strong class="tit">상품 금액</strong>
+										<span class="pay_txt">7,600원</span>
+									</li>
+									<li>
+										<strong class="tit">배달 금액</strong>
+										<span class="pay_txt">2,500원</span>
+									</li>
+								</ul><!-- thum_info_lst -->
+								<div class="all_order_pay">
+									<strong class="tit">총 주문 금액</strong>
+									<div class="rgt_pay_txt">
+										<span class="red_txt">7,600원</span>
+										<span class="save_txt">적립금 152원</span>
+									</div>
+								</div><!-- all_order_pay -->
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">2. 배달 날짜/시간 선택</h2>
+								<p class="pickup_info_txt">당일배달시 <span class="red_txt">2시간 전</span> 주문가능하며, <span class="red_txt">30일 이내</span> 배달 날짜 선택가능</p>
+								<div class="time_bx">
+									<a href="App_Order_030.html" class="time_txt">
+										<!-- 연도 날짜 시간 데이터가 뿌려지면 .time class명에 blue_txt addClass 시킴 -->
+										<span class="time">배달날짜/시간 선택</span>
+										<span class="ico"><img src="../svg/ico_calender.svg" alt="시간선택"></span>
+									</a>
+								</div><!-- time_bx -->
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">3. 배달 정보 입력</h2>
+								<div class="order_info_cont">
+									<div class="tab_type">
+										<ul class="tabs">
+											<li class="active lst01" rel="tab1"><a href="javascript:;">배달주소 선택</a></li>
+											<li class="lst02" rel="tab2"><a href="javascript:;">신규 입력</a></li>
+										</ul><!-- tabs -->
+										<div class="tab_container">
+											<div id="tab1" class="tab_content">
+												<ul class="shop_rdo_lst">
+													<li>
+														<div class="rdo_info_bx">
+															<label class="rdo_name">
+																 <input class="i_radio" value="" name="shop_rdo" type="radio" />
+																 <span class="name">홍길동</span>
+																 <span class="name_ico01">기본주소</span>
+																 <!-- 
+																 <span class="name_ico02">최근배달주소</span>
+																 -->
+															</label>
+															<span class="phone_info">011-111-1111</span>
+															<div class="add_lst">
+																<span class="add_txt">용인시 수지구 영동2로 251</span>
+																<span class="add_txt">영동 수지아파트 100동 901호 (08208)</span>
+															</div><!-- add_lst -->
+														</div><!-- rdo_info_bx -->
+													</li>
+													<li>
+														<div class="rdo_info_bx">
+															<label class="rdo_name">
+																 <input class="i_radio" value="" name="shop_rdo" type="radio" />
+																 <span class="name">홍길동</span>
+																 <!-- 
+																 <span class="name_ico01">기본주소</span>
+																 -->
+																 <span class="name_ico02">최근배달주소</span>
+															</label>
+															<span class="phone_info">011-111-1111</span>
+															<div class="add_lst">
+																<span class="add_txt">용인시 수지구 영동2로 251용인시 수지구 영동2로 251용인시 수지구 영동2로 251</span>
+																<span class="add_txt">영동 수지아파트 100동 901호 (08208)영동 수지아파트 100동 901호 (08208)</span>
+															</div><!-- add_lst -->
+														</div><!-- rdo_info_bx -->
+													</li>
+													<li>
+														<div class="rdo_info_bx">
+															<label class="rdo_name">
+																 <input class="i_radio" value="" name="shop_rdo" type="radio" />
+																 <span class="name">홍길동</span>
+																 <span class="name_ico01">기본주소</span>
+																 <!-- 
+																 <span class="name_ico02">최근배달주소</span>
+																 -->
+															</label>
+															<span class="phone_info">011-111-1111</span>
+															<div class="add_lst">
+																<span class="add_txt">용인시 수지구 영동2로 251</span>
+																<span class="add_txt">영동 수지아파트 100동 901호 (08208)</span>
+															</div><!-- add_lst -->
+														</div><!-- rdo_info_bx -->
+													</li>
+													<li>
+														<div class="rdo_info_bx">
+															<label class="rdo_name">
+																 <input class="i_radio" value="" name="shop_rdo" type="radio" />
+																 <span class="name">홍길동</span>
+																 <!-- 
+																 <span class="name_ico01">기본주소</span>
+																 -->
+																 <span class="name_ico02">최근배달주소</span>
+															</label>
+															<span class="phone_info">011-111-1111</span>
+															<div class="add_lst">
+																<span class="add_txt">용인시 수지구 영동2로 251용인시 수지구 영동2로 251용인시 수지구 영동2로 251</span>
+																<span class="add_txt">영동 수지아파트 100동 901호 (08208)영동 수지아파트 100동 901호 (08208)</span>
+															</div><!-- add_lst -->
+														</div><!-- rdo_info_bx -->
+													</li>
+												</ul><!-- shop_rdo_lst -->
+											</div><!-- //배달주소 선택 -->
+											<div id="tab2" class="tab_content">
+												<div class="add_write_cont">
+													<dl class="top_tit_info dnone"><!-- dnone : display:none -->
+														<dt>배달가능 지역 조회</dt>
+														<dd>배달 가능 지역을 확인 후 주소를 등록해주세요.</dd>
+													</dl><!-- top_tit_info -->
+													<div class="add_btn_bx dnone"><!-- dnone : display:none -->
+														<a href="javascript:;" class="btn_black01">배달가능 지역조회</a>
+													</div><!-- add_btn_bx -->
+													<div class="write_bx">
+														<ul class="write_lst">
+															<li>
+																<div class="form_input_bx">
+																	<label for="id_nick" class="write_lst_tit">주소 별명</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+																	<div class="form_input">
+																		<span class="input_type">
+																			<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																			<input id="id_nick" type="text" placeholder="예) 우리집"/>
+																		</span>
+																	</div><!-- form_input -->
+																</div><!-- form_input_bx -->
+															</li>
+															<li>
+																<div class="form_input_bx">
+																	<label for="id_name" class="write_lst_tit">이름</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+																	<div class="form_input">
+																		<span class="input_type">
+																			<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																			<input id="id_name" type="text" />
+																		</span>
+																	</div><!-- form_input -->
+																</div><!-- form_input_bx -->
+															</li>
+															<li>
+																<div class="form_input_bx">
+																	<label for="id_phone" class="write_lst_tit">휴대폰 번호</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+																	<div class="form_input">
+																		<span class="input_type">
+																			<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																			<input id="id_phone" type="password" />
+																		</span>
+																	</div><!-- form_input -->
+																</div><!-- form_input_bx -->
+															</li>
+															<li>
+																<div class="form_input_bx">
+																	<label for="id_add" class="write_lst_tit">주소</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+																	<div class="form_input">
+																		<div class="btn_form_bx btn_add_form">
+																			<span class="input_type">
+																				<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																				<input id="id_add" type="text" />
+																			</span>
+																			<a href="javascript:;" class="btn_gray btn_form" data-modal-target=".pop_address" >우편번호 찾기</a>
+																		</div>
+																		<div class="form_input form_mb">
+																			<span class="input_type">
+																				<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																				<input id="" type="password" />
+																			</span>
+																		</div><!-- form_input -->
+																		<div class="form_input">
+																			<span class="input_type">
+																				<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																				<input id="" type="password" placeholder="상세주소 입력"/>
+																			</span>
+																		</div><!-- form_input -->
+																		<ul class="btn_add_bx">
+																			<li>
+																				<label class="check_type">
+																					<input id="" class="" value="" type="checkbox" />
+																					<span class="txt">배달주소 목록에 추가</span>
+																				</label> 
+																			</li>
+																			<li>
+																				<label class="check_type">
+																					<input id="" class="" value="" type="checkbox" />
+																					<span class="txt">기본 배달주소로 설정</span>
+																				</label> 
+																			</li>
+																		</ul><!-- btn_add_bx -->
+																	</div><!-- form_input -->
+																</div><!-- form_input_bx -->
+															</li>
+														</ul><!-- write_lst -->
+													</div><!-- write_bx -->
+												</div><!-- add_write_cont -->
+											</div><!-- //신규 입력 -->
+										</div><!-- tab_container -->
+									</div><!-- tab_guide -->
+									
+								</div><!-- order_info_cont -->
+							<article><!-- order_bx -->
+						</li>
+							<li>
+							<article class="order_bx">
+								<h2 class="order_tit">4. 배달가능 가맹점 선택</h2>
+								<!-- 배달 가능 가맹점이 있을경우 -->
+								<div class="shop_tab_bx">
+									<ul class="tab_lst">
+										<li><span class="tab_bx"><a href="javascript:;" class="on">이수점</a></span></li><!-- 활성화시에 class명 on -->
+										<li><span class="tab_bx"><a href="javascript:;">동탄점</a></span></li>
+										<li><span class="tab_bx"><a href="javascript:;">동탄점</a></span></li>
+										<li><span class="tab_bx"><a href="javascript:;">동탄점</a></span></li>
+									</ul><!-- tab_lst -->
+									<div class="shop_info_bx">
+										<strong class="shop_tit dnone">이수점</strong><!-- dnone : display:none; -->
+										<ul class="shop_info_lst">
+											<li>
+												<strong class="tit">주소</strong>
+												<span class="txt">
+													서울특별시 동작구 동작대로29길 36서울특별시 동작구 동작대로29길 36서울특별시 동작구 동작대로29길 36
+												</span>
+											</li>
+											<li>
+												<strong class="tit">전화번호</strong>
+												<span class="txt">
+													02-111-1111
+												</span>
+											</li>
+										</ul><!-- shop_info_lst -->
+									</div><!-- shop_info_bx -->
+								</div><!-- shop_tab_bx -->
+								<div class="delevery_slide_bx dnone"><!-- dnone : display:none; -->
+									<a href="javascript:;" class="btn_view">배달지원 전체매장 보기</a>
+									<div class="slide_view">
+										<ul class="tab_lst">
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+											<li><span class="shop_info"><span class="txt">이수점</span></span></li>
+										</ul><!-- tab_lst -->
+									</div><!-- slide_view -->
+								</div><!-- delevery_slide_bx -->
+								<!-- //배달 가능 가맹점이 있을경우 -->
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">5. 특이사항 입력</h2>
+								<div class="order_etc_txt">
+									<div class="order_lst_text">
+										<label class="order_lst_tit">주변 건물 정보 및 배달 특이사항</label>
+										<div class="textarea_type">
+											<textarea class="i_text" cols="50" rows="5" placeholder="배달시 유의사항과 같은 기타 요청사항을 입력해주세요."></textarea> 
+										</div><!-- textarea_type -->
+									</div><!-- order_lst_text -->
+								</div>
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<div class="btn_view_bx"><a href="App_Pay_020.html" class="btn_black02">주문하기</a></div>
+						</li>
+					</ol><!-- view_lst_bx -->
+					
+
+					<!-- 우편번호 찾기 모달팝업 -->
+					<div class="layer pop_address">
+						<div class="bg">&nbsp;</div>
+						<section class="pop_layer pop_add_find">
+							<article class="pop_content">
+								<strong class="pop_tit">주소 검색</strong>
+								<div class="add_pop_cont">
+									<div class="add_srh_bx">
+										<input id="" class="add_input" type="text" placeholder="지번, 도로명, 건물명으로 검색"/>
+										<a href="javascript:;" class="btn_add_srh">검색</a>
+									</div><!-- add_srh_bx -->
+									<div class="pop_result_bx">
+										<strong class="add_tit">주소 검색 결과</strong>
+										<div class="add_result_lst">
+											<!-- 우편번호 검색 결과 값 -->
+											<p class="no_data">지번, 도로명, 건물명 등을 검색해주세요.</p>
+											<!-- //우편번호 검색 결과 값 -->
+										</div><!-- add_result_lst -->
+									</div><!-- pop_result_bx -->
+								</div><!-- add_pop_cont -->
+								<a href="javascript:;" class="pop_close"><span class="blind">팝업닫기</span></a>
+							</article><!-- pop_content -->
+						</section><!-- pop_layer01 -->
+					</div>
+					<!-- //우편번호 찾기 모달팝업 -->
+
+				</fieldset>
+			</form>
+		</section><!-- content -->
+		<!------------------ //content ------------------>
+	</div><!-- wrap -->
+</body>
+</html>

@@ -1,0 +1,1398 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<head>
+<meta charset="utf-8">
+<title>국선생 Mobile WebApp</title>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="robots" content="noindex, nofollow"> 
+<style>
+* { margin:0; padding:0;}
+body { padding:10px; font-family:'NanumGothic', dotum;}
+h1 {font-size:17px; font-weight:bold; padding:10px 10px; background-color:#272829; color:#fff; margin-bottom:10px;}
+h1 .Title { color:#eee;}
+table { width:100%; border-collapse:collapse; border-top:1px solid #1e1e1e;}
+table th,
+table td { line-height:1.5;}
+table th { text-align:left; background:#272829; color:#fff; font-size:12px; border:1px solid #dadada; padding:5px 10px;}
+table td { text-align:left; border:1px solid #ddd;font-size:12px; padding:5px;}
+table td:first-child {border-left:1px solid #ddd;}
+table td.noLine {border-bottom:0;}
+table td.depth1 { font-weight:bold; /* color:#0510f9; */}
+table tr:hover td {background:#deebde;}
+table td.center {text-align:center;}
+table td a {color:#cc0066;}
+table td a:visited { color:#1b09a0;}
+table td button {background:#ddd; padding:3px; border:1px solid #999;}
+table tr.e td{background:#efefef;}
+.e{background:#efefef;}
+table tr.i td{background:#e6fff8;}
+.i{background:#e6fff8;}
+table tr.p td{background:#fff7e6;}
+.p{background:#fff7e6;}
+.LinkInput {width:110px; font-size:12px; border:1px solid #dadada;}
+.selectDate {width:58px; font-size:12px; border:1px solid #dadada;}
+table td select {width:70px; padding:5px; border:1px solid #dadada;}
+table td.Complete { color:#110cf9; font-weight:bold;}
+a { text-decoration:none; color:#666;}
+.red_txt{color:#ee0101;}
+.btop td{border-top:1px solid red;}
+.state{padding:0;margin:0;list-style:none;overflow:hidden;float:right;}
+.state > li{float:left;overflow:hidden;padding:0 10px 0 0;}
+.state .txt{height:25px;line-height:25px;float:left;display:block;}
+.state .bg{display:block;width:70px;height:25px;float:left;display:block;margin:0 0 0 5px;border:1px solid #f0f0f0;}
+.progress{width:auto;overflow:hidden;padding:0 0 10px;}
+.td_lst{padding:0;margin:0;list-style:none;}
+.td_lst > li{font-size:12px;line-height:18px;text-align:left;padding:0 0 0 8px;position:relative;}
+.td_lst > li:before{position:absolute;left:0;top:0;content:"-";}
+
+</style>
+</head>
+<body>
+<h1><span class="Title">국선생 Mobile WebApp</span></h1>
+<div class="progress">
+	<ul class="state">
+		<li>
+			<span class="txt">진행중</span>
+			<span class="ico"><span class="bg i"></span></span>
+		</li>
+		<li>
+			<span class="txt">준비중</span>
+			<span class="ico"><span class="bg p"></span></span>
+		</li>
+		<li>
+			<span class="txt">완료</span>
+			<span class="ico"><span class="bg e"></span></span>
+		</li>
+	</ul>
+</div>
+<table>
+	<colgroup>
+		<col style="width:10%">
+		<col>
+	</colgroup>
+	<thead>
+		<tr>
+			<th>Menu</th>
+			<th>1depth</th>
+			<th>2depth</th>
+			<th>3depth</th>
+			<th>4depth</th>
+			<th>5depth</th>
+			<th>6depth</th>
+			<th>Folder</th>
+			<th>File Location</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr class="">
+			<td>가이드</td>
+			<td>헤더영역</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/header.html" target="_blank">html/header.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>목록</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/list.html" target="_blank">html/list.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>버튼</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/button.html" target="_blank">html/button.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>폼요소</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/form.html" target="_blank">html/form.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>타이틀</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/tit.html" target="_blank">html/tit.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>모달팝업</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/modal.html" target="_blank">html/modal.html</a></td>
+			<td></td>
+			<td><span style="color:red">신규 페이지</span></td>
+		</tr>
+		<tr class="">
+			<td>메인</td>
+			<td></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Main_010.html" target="_blank">html/App_Main_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>이벤트 비쥬얼</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Main_event_popup.html" target="_blank">html/App_Main_event_popup.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>상품 목록(국,찌개 등등)</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Main_020.html" target="_blank">html/App_Main_020.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td>상품 상세</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Item_010.html" target="_blank">html/App_Item_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>장바구니</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Cart_010.html" target="_blank">html/App_Cart_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>픽업신청</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Order_010.html" target="_blank">html/App_Order_010.html</a></td>
+			<td></td>
+			<td>	
+				
+				<ul class="td_lst">
+					<li>달력아이콘 클릭시 픽업 시간선택 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>픽업정보에서 이름 미입력시 모달팝업</td>
+			<td></td>
+			<td><a href="html/App_Order_011.html" target="_blank">html/App_Order_011.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>픽업정보에서 이름 미입력시 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>픽업정보에서 휴대폰번호 미입력시 모달팝업</td>
+			<td></td>
+			<td><a href="html/App_Order_012.html" target="_blank">html/App_Order_012.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>픽업정보에서 휴대폰번호 미입력시 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>결제</td>
+			<td></td>
+			<td><a href="html/App_Pay_010.html" target="_blank">html/App_Pay_010.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>하단 결제하기 버튼 클릭시 적립금사용 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>개인정보처리방침 동의</td>
+			<td><a href="html/App_terms_050.html" target="_blank">html/App_terms_050.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>주문완료</td>
+			<td><a href="html/App_Complete_010.html" target="_blank">html/App_Complete_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>접수대기중</td>
+			<td><a href="html/App_Complete_011.html" target="_blank">html/App_Complete_011.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>배달신청</td>
+			<td>배달가능 가맹점 선택시</td>
+			<td></td>
+			<td><a href="html/App_Order_020.html" target="_blank">html/App_Order_020.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>신규입력 탭에서 우편번호 찾기 버튼 클릭시 주소검색 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>배달가능 가맹점 미 선택시</td>
+			<td></td>
+			<td><a href="html/App_Order_022.html" target="_blank">html/App_Order_022.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>신규입력 탭에서 우편번호 찾기 버튼 클릭시 주소검색 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>우편번호 찾기 모달펍업(초기값)</td>
+			<td></td>
+			<td><a href="html/App_Add_p01.html" target="_blank">html/App_Add_p01.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>신규입력 탭에서 우편번호 찾기 버튼 클릭시 주소검색 모달팝업(초기값) 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>우편번호 찾기 모달펍업(결과값)</td>
+			<td></td>
+			<td><a href="html/App_Add_p02.html" target="_blank">html/App_Add_p02.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>신규입력 탭에서 우편번호 찾기 버튼 클릭시 주소검색 모달팝업(결과값) 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>배달받을 날짜/시간 선택</td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Order_030.html" target="_blank">html/App_Order_030.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>결제</td>
+			<td></td>
+			<td><a href="html/App_Pay_020.html" target="_blank">html/App_Pay_020.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>개인정보처리방침 동의</td>
+			<td><a href="html/App_terms_060.html" target="_blank">html/App_terms_060.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>주문완료</td>
+			<td><a href="html/App_Complete_020.html" target="_blank">html/App_Complete_020.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>접수대기중</td>
+			<td><a href="html/App_Complete_021.html" target="_blank">html/App_Complete_021.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>이벤트 상세</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Main_011.html" target="_blank">html/App_Main_011.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td>마이페이지</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_MyPage_010.html" target="_blank">html/App_MyPage_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td>비밀번호 확인</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Personal_010.html" target="_blank">html/App_Personal_010.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>로그인하기 버튼 클릭시 로그인실패 모달팝업 노출 </li>
+				</ul>
+			</td>
+		</tr>
+		
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>개인정보 수정</td>
+			<td>휴대폰 번호 인증번호 잘못입력 모달팝업 / 회원탈퇴하기 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Personal_020.html" target="_blank">html/App_Personal_020.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>휴대폰번호 입력에서 인증 확인 버튼 클릭시 휴대폰 번호 인증번호 잘못입력 모달팝업 노출</li>
+					<li>회원탈퇴하기 버튼 클릭시 회원탈퇴 확인/취소 모달팝업 노출</li>
+					<li>회원탈퇴하기모달팝업에서 확인버튼 클릭시 회원탈퇴 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>입력시간 초과시 모달팝업 / 회원탈퇴하기 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Phone_p06.html" target="_blank">html/App_Phone_p06.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>휴대폰번호 입력에서 인증 확인 버튼 클릭시 입력시간 초과 모달팝업 노출</li>
+					<li>회원탈퇴하기 버튼 클릭시 회원탈퇴 확인/취소 모달팝업 노출</li>
+					<li>회원탈퇴하기모달팝업에서 확인버튼 클릭시 회원탈퇴 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>적립금 내역</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Point_010.html" target="_blank">html/App_Point_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td>적립/사용내역 없을경우</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Point_011.html" target="_blank">html/App_Point_011.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>배달주소관리</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Delivery_010.html" target="_blank">html/App_Delivery_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>배달주소등록</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Delivery_020.html" target="_blank">html/App_Delivery_020.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>주소검색 버튼 클릭시 주소검색 모달팝업(초기값) 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>우편번호 찾기 모달펍업(초기값)</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Add_p05.html" target="_blank">html/App_Add_p05.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>주소검색 버튼 클릭시 주소검색 모달팝업(초기값) 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>우편번호 찾기 모달펍업(결과값)</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Add_p06.html" target="_blank">html/App_Add_p06.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>주소검색 버튼 클릭시 주소검색 모달팝업(결과값) 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td>배달주소상세</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Delivery_030.html" target="_blank">html/App_Delivery_030.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>배달주소수정</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Delivery_031.html" target="_blank">html/App_Delivery_031.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>주소검색 버튼 클릭시 주소검색 모달팝업(초기값) 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>우편번호 찾기 모달펍업(초기값)</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Add_p07.html" target="_blank">html/App_Add_p07.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>주소검색 버튼 클릭시 주소검색 모달팝업(초기값) 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>우편번호 찾기 모달펍업(결과값)</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Add_p08.html" target="_blank">html/App_Add_p08.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>주소검색 버튼 클릭시 주소검색 모달팝업(결과값) 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>주문/배달내역조회</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Lookup_010.html" target="_blank">html/App_Lookup_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>상세</td>
+			<td>구매내역 상세/배달주문,결제에 대한 상세 내역</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Lookup_030.html" target="_blank">html/App_Lookup_030.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>주문 취소 확인클릭시 모달팝업</li>
+					<li>주문 상품변경 확인클릭시 모달팝업</li>
+				</ul>
+			</td>
+		</tr>
+		
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>구매내역 상세/주문,결제에 대한 상세 내역</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Lookup_040.html" target="_blank">html/App_Lookup_040.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>취소/환불내역조회</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Lookup_020.html" target="_blank">html/App_Lookup_020.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		
+
+		<tr class="">
+			<td>고객센터</td>
+			<td>공지사항</td>
+			<td>목록</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_CS_010.html" target="_blank">html/App_CS_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td>상세</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_CS_011.html" target="_blank">html/App_CS_011.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>안내</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_CS_020.html" target="_blank">html/App_CS_020.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>자주찾는 질문</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_CS_030.html" target="_blank">html/App_CS_030.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>1:1 상담</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_CS_040.html" target="_blank">html/App_CS_040.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>문의등록</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_CS_041.html" target="_blank">html/App_CS_041.html</a></td>
+			<td></td>
+			<td>	
+				
+				<ul class="td_lst">
+					<li>뒤로가기 버튼 클릭시 1:1문의 작성 취소 모달팝업 노출</li>
+					<li>문의하기 버튼 클릭시 문의 완료 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>상세</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_CS_042.html" target="_blank">html/App_CS_042.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>삭제하기 버튼 클릭시 1:1 문의 삭제 확인/취소 모달팝업 노출</li>
+					<li>1:1 문의 삭제 확인/취소 모달팝업에서 확인버튼 클릭하면 문의삭제 확인 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>답변노출시</td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_CS_043.html" target="_blank">html/App_CS_043.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>삭제하기 버튼 클릭시 1:1 문의 삭제 확인/취소 모달팝업 노출</li>
+					<li>1:1 문의 삭제 확인/취소 모달팝업에서 확인버튼 클릭하면 문의삭제 확인 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>수정</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_CS_044.html" target="_blank">html/App_CS_044.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>수정완료 버튼 클릭시 수정완료 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td>로그인</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Account_010.html" target="_blank">html/App_Account_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>로그인실패</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Sign_p01.html" target="_blank">html/App_Sign_p01.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>로그인하기 버튼 클릭시 로그인실패 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Sign_p011.html" target="_blank">html/App_Sign_p011.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>로그인하기 버튼 클릭시 비밀번호 요청 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>아이디찾기</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Account_020.html" target="_blank">html/App_Account_020.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>인증완료</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Account_021.html" target="_blank">html/App_Account_021.html</a></td>
+			<td></td>
+			<td>
+				<ul class="td_lst">
+					<li>아이디찾기 버튼 클릭시 인증번호 미 입력 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>인증번호 미 입력 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Phone_p01.html" target="_blank">html/App_Phone_p01.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>아이디찾기 버튼 클릭시 인증번호 미 입력 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>휴대폰 번호 인증 실패 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Phone_p02.html" target="_blank">html/App_Phone_p02.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>아이디찾기 버튼 클릭시 휴대폰 번호 인증 실패 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>입력시간 초과 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Phone_p03.html" target="_blank">html/App_Phone_p03.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>아이디찾기 버튼 클릭시 입력시간 초과 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>입력오류 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Phone_p04.html" target="_blank">html/App_Phone_p04.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>아이디찾기 버튼 클릭시 입력오류 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td>아이디전체 확인</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Account_022.html" target="_blank">html/App_Account_022.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		
+		<tr class="">
+			<td></td>
+			<td>비밀번호 찾기</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Account_030.html" target="_blank">html/App_Account_030.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>입력오류 모달 팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Error_p010.html" target="_blank">html/App_Error_p010.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>비밀번호 찾기 버튼 클릭시 임시 비밀번호 빌송 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>임시 비밀번호 빌송 모달 팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Sign_p04.html" target="_blank">html/App_Sign_p04.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>비밀번호 찾기 버튼 클릭시 임시 비밀번호 빌송 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+	
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>입력오류 모달 팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Sign_p042.html" target="_blank">html/App_Sign_p042.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>입력오류 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td>임시 비밀번호 발송</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Account_031.html" target="_blank">html/App_Account_031.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td>새로운 비밀번호 입력</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Account_032.html" target="_blank">html/App_Account_032.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>비밀번호 변경하기 버튼 클릭시 비밀번호 변경완료 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>회원가입</td>
+			<td>가입정보입력</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Account_050.html" target="_blank">html/App_Account_050.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>아이디입력오류 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Error_p03.html" target="_blank">html/App_Error_p03.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>회원가입하기 버튼 클릭시 아이디 입력오류 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>아이디 미 입력 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Missing_p01.html" target="_blank">html/App_Missing_p01.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>회원가입하기 버튼 클릭시 아이디 미 입력 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>비밀번호 미 입력 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Missing_p02.html" target="_blank">html/App_Missing_p02.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>회원가입하기 버튼 클릭시 비밀번호 미 입력 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>이름 미 입력 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Missing_p03.html" target="_blank">html/App_Missing_p03.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>회원가입하기 버튼 클릭시 이름 미 입력 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>휴대폰번호 미입력 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Missing_p04.html" target="_blank">html/App_Missing_p04.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>회원가입하기 버튼 클릭시 휴대폰번호 미입력 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>주소 미입력 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Missing_p05.html" target="_blank">html/App_Missing_p05.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>회원가입하기 버튼 클릭시 주소 미입력 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>약관동의 미체크 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Missing_p06.html" target="_blank">html/App_Missing_p06.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>회원가입하기 버튼 클릭시 약관동의 미체크 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>휴대폰 번호 인증번호 잘못입력시 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Missing_p07.html" target="_blank">html/App_Missing_p07.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+				<ul class="td_lst">
+					<li>휴대폰번호 입력에서 인증 확인 버튼 클릭시 휴대폰 번호 인증번호 잘못입력 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="e">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>입력시간 초과시 모달팝업</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Missing_p08.html" target="_blank">html/App_Missing_p08.html</a></td>
+			<td></td>
+			<td>
+				
+				<ul class="td_lst">
+					<li>휴대폰번호 입력에서 인증 확인 버튼 클릭시 입력시간 초과 모달팝업 노출</li>
+				</ul>
+			</td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>이용약관 동의</td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_terms_030.html" target="_blank">html/App_terms_030.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>개인정보처리방침 수집</td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_terms_040.html" target="_blank">html/App_terms_040.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td></td>
+			<td>회원가입완료</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td><a href="html/App_Account_060.html" target="_blank">html/App_Account_060.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+
+		<tr class="">
+			<td>검색</td>
+			<td></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Search_010.html" target="_blank">html/App_Search_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>검색결과 없음</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Search_020.html" target="_blank">html/App_Search_020.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td></td>
+			<td>검색 후 상품 노출</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Search_030.html" target="_blank">html/App_Search_030.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td>회사소개</td>
+			<td></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_Brand_010.html" target="_blank">html/App_Brand_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td>게인정보처리방침</td>
+			<td></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_terms_010.html" target="_blank">html/App_terms_010.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="">
+			<td>이용약관</td>
+			<td></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td></td>
+			<td><a href="html/App_terms_020.html" target="_blank">html/App_terms_020.html</a></td>
+			<td></td>
+			<td></td>
+		</tr>
+	</tbody>
+</table>
+</body>
+</html>

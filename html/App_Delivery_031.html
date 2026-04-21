@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/jquery-ui.css">
+</head>
+
+<body>
+	<div class="wrap">
+		<!------------------ header01 ------------------>
+		<header class="header01">
+			<h1 class="top_logo">
+				배달 주소
+			</h1><!-- top_logo -->
+			<div class="side_wrap">
+				<a href="App_MyPage_010.html" class="btn_sidemenu"><span class="blind">이전메뉴로 가기</span></a>
+			</div><!-- side_wrap -->
+		</header><!-- header01 -->
+		<!------------------ //header01 ------------------>
+		<hr />
+
+		<form action="#">
+			<fieldset class="srch">
+				<legend>배달 주소 입력</legend>
+				<!------------------ content ------------------>
+				<section class="content">
+					<article class="inquery_write">
+						<div class="write_lst_cont">
+							<ul class="write_lst">
+								<li>
+									<div class="form_input_bx">
+										<label for="nick_input" class="write_lst_tit">주소 별명</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+										<div class="form_input">
+											<span class="input_type">
+												<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+												<input id="nick_input" type="text" value="우리집"/>
+											</span>
+										</div><!-- form_input -->
+									</div><!-- form_input_bx -->
+								</li>
+								<li>
+									<div class="form_input_bx">
+										<label for="name_input" class="write_lst_tit">이름</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+										<div class="form_input">
+											<span class="input_type">
+												<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+												<input id="name_input" type="text" value="홍길동"/>
+											</span>
+										</div><!-- form_input -->
+									</div><!-- form_input_bx -->
+								</li>
+								<li>
+									<div class="form_input_bx">
+										<label for="phone_input" class="write_lst_tit">휴대폰 번호</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+										<div class="form_input">
+											<span class="input_type">
+												<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+												<input id="phone_input" type="text" value="011-111-1111"/>
+											</span>
+										</div><!-- form_input -->
+									</div><!-- form_input_bx -->
+								</li>
+								<li class="btn_add_form">
+									<div class="form_input_bx">
+										<label for="id_add" class="write_lst_tit">주소</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+										<div class="form_input">
+											<div class="btn_form_bx btn_add_form">
+												<span class="input_type">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="id_add" type="text" value="12345"/>
+												</span>
+												<a href="javascript:;" class="btn_gray btn_form" data-modal-target=".pop_address" >우편번호 찾기</a>
+											</div>
+											<div class="form_input form_mb">
+												<span class="input_type">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="" type="text" value="구로구 신도림동 460-12 신도림동"/>
+												</span>
+											</div><!-- form_input -->
+											<div class="form_input">
+												<span class="input_type">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="" type="text" placeholder="상세주소 입력" value="영동 수지아파트 111동 111호"/>
+												</span>
+											</div><!-- form_input -->
+										</div><!-- form_input -->
+									</div><!-- form_input_bx -->
+								</li>
+							</ul><!-- write_lst -->
+							<a href="App_Delivery_030.html" class="btn_black">수정하기</a>
+						</div><!-- cont -->
+					</article><!-- inquery_write -->
+				</section><!-- content -->
+				<!-- 우편번호 찾기 모달팝업 -->
+				<div class="layer pop_address">
+					<div class="bg">&nbsp;</div>
+					<section class="pop_layer pop_add_find">
+						<article class="pop_content">
+							<strong class="pop_tit">주소 검색</strong>
+							<div class="add_pop_cont">
+								<div class="add_srh_bx">
+									<input id="" class="add_input" type="text" placeholder="지번, 도로명, 건물명으로 검색"/>
+									<a href="javascript:;" class="btn_add_srh">검색</a>
+								</div><!-- add_srh_bx -->
+								<div class="pop_result_bx">
+									<strong class="add_tit">주소 검색 결과</strong>
+									<div class="add_result_lst">
+										<!-- 우편번호 검색 결과 값 -->
+										<p class="no_data">지번, 도로명, 건물명 등을 검색해주세요.</p>
+										<!-- //우편번호 검색 결과 값 -->
+									</div><!-- add_result_lst -->
+								</div><!-- pop_result_bx -->
+							</div><!-- add_pop_cont -->
+							<a href="javascript:;" class="pop_close"><span class="blind">팝업닫기</span></a>
+						</article><!-- pop_content -->
+					</section><!-- pop_layer01 -->
+				</div>
+				<!-- //우편번호 찾기 모달팝업 -->
+				<!------------------ //content ------------------>
+			</fieldset>
+		</form>
+		
+	</div><!-- wrap -->
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/jquery-ui.css">
+</head>
+
+<body>
+	<div class="wrap">
+		<!------------------ header01 ------------------>
+		<header class="header01">
+			<h1 class="top_logo">
+				회원가입
+			</h1><!-- top_logo -->
+			<div class="side_wrap">
+				<a href="#none" class="btn_sidemenu"><span class="blind">이전메뉴로 가기</span></a>
+			</div><!-- side_wrap -->
+		</header><!-- header01 -->
+		<!------------------ //header01 ------------------>
+		<hr />
+
+		<form action="#">
+			<fieldset class="srch">
+				<legend>회원가입</legend>
+				<!------------------ content ------------------>
+				<section class="content">
+					<div class="cont">
+						<article class="write_lst_cont">
+							<div class="write_bx">
+								<h3 class="write_tit">개인정보 입력</h3>
+								<ul class="write_lst">
+									<li>
+										<div class="form_input_bx">
+											<label for="id_input" class="write_lst_tit">아이디</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+											<div class="form_input">
+												<span class="input_type top_lst_form">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="id_input" type="text" />
+												</span>
+												<span class="select_type top_lst_form">
+													<select>
+														<option>@naver.com</option>
+													</select>
+												</span>
+												<span class="input_type">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="id_input" type="text" value="예) @gmail.com" />
+												</span>
+											</div><!-- form_input -->
+										</div><!-- form_input_bx -->
+									</li>
+									<li>
+										<div class="form_input_bx">
+											<label for="id_pw" class="write_lst_tit">비밀번호</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+											<div class="form_input">
+												<!-- 인풋박스 활성화시에 class명 .input_type에 class명 hover 삽입 -->
+												<span class="input_type hover">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="id_pw" value="1234" type="password" placeholder="비밀번호 8~16자리 영문,숫자 포함"/>
+												</span>
+												<span class="form_info_txt">8자이상 16자 미만으로 입력하셔야 합니다.</span>
+											</div><!-- form_input -->
+										</div><!-- form_input_bx -->
+									</li>
+									<li>
+										<div class="form_input_bx">
+											<label for="id_pw01" class="write_lst_tit">비밀번호확인</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+											<div class="form_input">
+												<!-- 인풋박스 활성화시에 class명 .input_type에 class명 hover 삽입 -->
+												<span class="input_type hover">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="id_pw01" value="1234" type="password" placeholder="비밀번호확인"/>
+												</span>
+												<span class="form_info_txt">비밀번호가 일치하지 않습니다.</span>
+											</div><!-- form_input -->
+										</div><!-- form_input_bx -->
+									</li>
+									<li class="line">
+										<div class="form_input_bx">
+											<label for="id_name" class="write_lst_tit">이름</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+											<div class="form_input">
+												<span class="input_type">
+													<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+													<input id="id_name" type="text" />
+												</span>
+											</div><!-- form_input -->
+										</div><!-- form_input_bx -->
+									</li>
+									<li>
+										<div class="form_input_bx">
+											<label for="id_phone" class="write_lst_tit">휴대폰 번호</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+											<div class="form_input">
+												<div class="btn_form_bx">
+													<span class="input_type">
+														<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+														<input id="id_phone" type="text" placeholder="‘ - ‘없이 입력"/>
+													</span>
+													<a href="javascript:;" class="btn_gray btn_form">인증번호 발송</a>
+												</div>
+
+												<div class="btn_form_bx form_input_nm">
+													<span class="input_type">
+														<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+														<input id="" type="text" placeholder="인증번호 입력"/>
+													</span>
+													<a href="javascript:;" class="btn_black01 btn_form">확인</a>
+												</div>
+												<!-- 인증번호 발송 남은시간/인증완료 영역 -->
+												<span class="phone_result_bx">
+													<!-- 남은시간 
+													<span class="red_txt">남은시간 : 04:59</span>
+													 //남은시간 -->
+													<!-- 인증완료 -->
+													<span class="blue_txt">인증완료</span>
+													<!-- //인증완료 -->
+												</span><!-- phone_result_bx -->
+												<!-- //인증번호 발송 남은시간/인증완료 영역 -->
+											</div><!-- form_input -->
+										</div><!-- form_input_bx -->
+									</li>
+									
+								</ul><!-- write_lst -->
+							</div><!-- write_bx -->
+							<div class="write_bx">
+								<h3 class="write_tit">이용약관</h3>
+								<div class="terms_lst_bx">
+									<div class="top_terms_bx">
+										<label class="check_type">
+											<input id="" value="" type="checkbox" class="all_check_bx"/>
+											<span class="txt">전체 동의하기</span>
+										</label> 
+									</div><!-- top_terms_bx -->
+									<ul class="terms_lst">
+										<li>
+											<label class="check_type">
+												<input id="" value="" type="checkbox" class="check_bx"/>
+												<span class="txt">이용약관 동의<em class="red_txt">(필수)</em></span>
+											</label> 
+											<a href="App_terms_030.html" class="view_lnk">자세히 보기</a>
+										</li>
+										<li>
+											<label class="check_type">
+												<input id="" value="" type="checkbox" class="check_bx"/>
+												<span class="txt">개인정보처리방침 수집<em class="red_txt">(필수)</em></span>
+											</label> 
+											<a href="App_terms_040.html" class="view_lnk">자세히 보기</a>
+										</li>
+										<li>
+											<label class="check_type">
+												<input id="" value="" type="checkbox" class="check_bx"/>
+												<span class="txt">이벤트 광고 정보 알림<em class="gray_txt">(선택)</em></span>
+											</label> 
+										</li>
+									</ul><!-- terms_lst -->
+								</div><!-- terms_lst_bx -->
+							</div><!-- write_bx -->
+							<div class="write_bx">
+								<a href="App_Account_060.html" class="btn_black">회원가입하기</a>
+							</div><!-- write_bx -->
+						</article><!-- write_lst_cont -->
+					</div><!-- cont -->
+				</section><!-- content -->
+				<!------------------ //content ------------------>
+			</fieldset>
+		</form>
+	</div><!-- wrap -->
+</body>
+</html>

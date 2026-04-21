@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 48.2 (47327) - http://www.bohemiancoding.com/sketch -->
+    <title>ic_main_dish</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ic_main_dish">
+            <g id="ic_main_dish_24px" transform="translate(2.000000, 3.000000)" fill="#333333">
+                <path d="M10,0.981132075 C10.5618113,0.981132075 11.0188679,1.43818868 11.0188679,2 C11.0188679,2.56181132 10.5618113,3.01886792 10,3.01886792 C9.43818868,3.01886792 8.98113208,2.56181132 8.98113208,2 C8.98113208,1.43818868 9.43818868,0.981132075 10,0.981132075 M10,4 C11.1045283,4 12,3.10460377 12,2 C12,0.895396226 11.1045283,0 10,0 C8.89539623,0 8,0.895396226 8,2 C8,3.10460377 8.89539623,4 10,4" id="Fill-1"></path>
+                <path d="M19.0909091,13.9914712 L0.909090909,13.9914712 C1.11999392,8.73315215 5.1,4.94296205 10,4.94296205 C14.9,4.94296205 18.880073,8.73315215 19.0909091,13.9914712 Z M19.9755998,15 L0.0243550216,15 C0.00858139649,14.9511911 0,14.8987119 0,14.8440636 C0,8.86459614 4.48595318,4 10,4 C15.5140468,4 20,8.86459614 20,14.8440636 C20,14.8987432 19.9913971,14.9512118 19.9755998,15 Z" id="Combined-Shape"></path>
+            </g>
+            <path d="M2.5,20.5 L21.5262976,20.5" id="Line" stroke="#333333" stroke-linecap="round" stroke-linejoin="round"></path>
+        </g>
+    </g>
+</svg>

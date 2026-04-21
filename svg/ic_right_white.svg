@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 48.2 (47327) - http://www.bohemiancoding.com/sketch -->
+    <title>ic_right_white</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ic_right_white">
+            <g id="ic_right_gray_24px">
+                <rect id="bounce" x="0" y="0" width="24" height="24"></rect>
+                <path d="M9.02272727,11.4772727 L9,11.4545455 L14.4545455,6 L15,6.54545455 L10.0227273,11.5227273 L15,16.5 L14.5,17 L9,11.5 L9.02272727,11.4772727 Z" id="Combined-Shape" fill="#FFFFFF" fill-rule="nonzero" transform="translate(12.000000, 11.500000) rotate(180.000000) translate(-12.000000, -11.500000) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

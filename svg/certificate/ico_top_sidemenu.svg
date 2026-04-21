@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 48.2 (47327) - http://www.bohemiancoding.com/sketch -->
+    <title>ic_menu</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ic_menu">
+            <g id="ic_menu_black_24px">
+                <polygon id="bounce" points="0 0 24 0 24 24 0 24"></polygon>
+                <g id="Group" transform="translate(2.000000, 5.000000)" fill="#333333">
+                    <path d="M0,14 C0.219246575,14.0068966 0,14.2276552 0,14 C0,14.7723448 0.219246575,14.9931034 0,15 L20,15 C19.7807534,14.9931034 20,14.7723448 20,15 C20,14.2276552 19.7807534,14.0068966 20,14 L0,14 Z" id="Fill-5"></path>
+                    <path d="M0,7 C0.219246575,7.00689655 0,7.22765517 0,7 C0,7.77234483 0.219246575,7.99310345 0,8 L20,8 C19.7807534,7.99310345 20,7.77234483 20,8 C20,7.22765517 19.7807534,7.00689655 20,7 L0,7 Z" id="Fill-5"></path>
+                    <path d="M0,0 C0.219246575,0.00689655172 0,0.227655172 0,0 C0,0.772344828 0.219246575,0.993103448 0,1 L20,1 C19.7807534,0.993103448 20,0.772344828 20,1 C20,0.227655172 19.7807534,0.00689655172 20,0 L0,0 Z" id="Fill-5"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/jquery-ui.css">
+	
+</head>
+
+<body>
+	<div class="wrap">
+		<!------------------ header01 ------------------>
+		<header class="header01">
+			<h1 class="top_logo">
+				배달 날짜/시간 선택
+			</h1><!-- top_logo -->
+			<a href="App_Order_020.html" class="btn_main_lnk"><span class="blind">이전메뉴로 가기</span></a>
+		</header><!-- header01 -->
+		<!------------------ //header01 ------------------>
+		<hr />
+		<!------------------ content ------------------>
+		<section class="content">
+			<form action="#">
+				<fieldset class="srch">
+					<legend>배달 날짜/시간 선택</legend>
+					<ul class="view_lst_bx">
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">배달 날짜 선택</h2>
+								<!-- 데이트 피커 -->
+								<div class="datepicker"></div>
+								<!-- //데이트 피커 -->
+								<ul class="date_notice_lst">
+									<li>배달일은 주문일 기준 <span class="red_txt">30 이내</span>선택이 가능합니다.</li>
+									<li>당일 배달시 <span class="red_txt">2시간 이후</span>부터 배달이 가능합니다.</li>
+								</ul><!-- date_notice_lst -->
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">배달 시간 선택</h2>
+								<div class="order_time_select">
+									<div class="rdo_time_bx">
+										<ul class="rdo_time_lst">
+											<li>
+												<span class="rdo_time disabeld"><!-- 라디오버튼 disabled시 class명 .disabeld 삽입 -->
+													<label class="time_label">
+														<span class="time_txt">12:00</span>
+														<input id="time_rdo01" class="i_radio" name="time_rdo" value="12:00" type="radio" disabled />
+													</label>
+												</span>
+											</li>
+											<li>
+												<span class="rdo_time disabeld"><!-- 라디오버튼 disabled시 class명 .disabeld 삽입 -->
+													<label class="time_label">
+														<span class="time_txt">13:00</span>
+														<input id="time_rdo02" class="i_radio" name="time_rdo" value="13:00" type="radio" disabled />
+													</label>
+												</span>
+											</li>
+											<li>
+												<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+													<label class="time_label">
+														<span class="time_txt">14:00</span>
+														<input id="time_rdo03" class="i_radio" name="time_rdo" value="14:00" type="radio" />
+													</label>
+												</span>
+											</li>
+											<li>
+												<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+													<label class="time_label">
+														<span class="time_txt">15:00</span>
+														<input id="time_rdo04" class="i_radio" name="time_rdo" value="15:00" type="radio" />
+													</label>
+												</span>
+											</li>
+											<li>
+												<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+													<label class="time_label">
+														<span class="time_txt">16:00</span>
+														<input id="time_rdo05" class="i_radio" name="time_rdo" value="16:00" type="radio" />
+													</label>
+												</span>
+											</li>
+											<li>
+												<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+													<label class="time_label">
+														<span class="time_txt">17:00</span>
+														<input id="time_rdo06" class="i_radio" name="time_rdo" value="17:00" type="radio" />
+													</label>
+												</span>
+											</li>
+											<li>
+												<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+													<label class="time_label">
+														<span class="time_txt">18:00</span>
+														<input id="time_rdo07" class="i_radio" name="time_rdo" value="18:00" type="radio" />
+													</label>
+												</span>
+											</li>
+											<li>
+												<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+													<label class="time_label">
+														<span class="time_txt">19:00</span>
+														<input id="time_rdo08" class="i_radio" name="time_rdo" value="19:00" type="radio" />
+													</label>
+												</span>
+											</li>
+										</ul><!-- rdo_time_lst -->
+									</div><!-- rdo_time_bx -->
+									<ul class="date_notice_lst">
+										<li>당일배달시 현시간 기준 <span class="red_txt">2시간 이후</span>부터 시간선택이 <span class="red_txt">가능</span>합니다.</li>
+										<li>당일 배달시 <span class="red_txt">18시</span>부터 배달이 불가능합니다.</li>
+									</ul><!-- date_notice_lst -->
+								</div><!-- order_time_select -->
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">배달일/시간 확인</h2>
+								<dl class="pop_time_info">
+									<dt>상품 배달 시간</dt>
+									<dd>
+										<span class="today blue_txt"><b class="date">17.12.06(수)</b> <b class="time">16:00</b></span>
+									</dd>
+								</dl><!-- pop_time_info -->
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<div class="btn_view_bx"><a href="App_Order_020.html" class="btn_black02">선택완료</a></div>
+						</li>
+					</ul>
+				</fieldset>
+			</form>
+		</section><!-- content -->
+		<!------------------ //content ------------------>
+	</div><!-- wrap -->
+	<script>
+	$(function(){
+		var $txtDate = $('.pop_time_info .date');
+		var $txtTime = $('.pop_time_info .time');
+		var weeks = ['월', '화', '수', '목', '금', '토', '일'];
+		var holidays = {
+			"0101":{type:0, title:"신정", year:""},
+			"0301":{type:0, title:"삼일절", year:""},
+			"0505":{type:0, title:"어린이날", year:""},
+			"0606":{type:0, title:"현충일", year:""},
+			"0815":{type:0, title:"광복절", year:""},
+			"1003":{type:0, title:"개천절", year:""},
+			"1009":{type:0, title:"한글날", year:""},
+			"1225":{type:0, title:"크리스마스", year:""},
+		 
+			"0209":{type:0, title:"설날", year:"2018"},
+			"0210":{type:0, title:"설날", year:"2018"},
+			"0211":{type:0, title:"설날", year:"2018"},
+			"0918":{type:0, title:"추석", year:"2018"},
+			"0919":{type:0, title:"추석", year:"2018"},
+			"0920":{type:0, title:"추석", year:"2018"},
+			"0517":{type:0, title:"석가탄신일", year:"2018"}
+		};//데이트피커 휴일 지정
+
+		$('.datepicker').datepicker({
+			dayNamesMin: ['일', '월', '화', '수', '목', '금', '토'], // 요일
+			monthNames : ['01월', '02월', '03월', '04월', '05월', '06월', '07월', '08월', '09월', '10월', '11월', '12월'],//월
+			monthNamesShort : ['01월', '02월', '03월', '04월', '05월', '06월', '07월', '08월', '09월', '10월', '11월', '12월'], //월  
+			dateFormat: 'yy.m.d',//일 형식
+			showMonthAfterYear: true,//다음달표시
+			showOtherMonths: true,//이전달표시
+			firstDay:0,//월을 일요일부터 달로 뿌려줌
+			minDate: 0,
+			dateFomat:"yy mm dd",
+			beforeShowDay: function(day) {
+				var result;
+				// 포맷에 대해선 다음 참조(http://docs.jquery.com/UI/Datepicker/formatDate)
+				var holiday = holidays[$.datepicker.formatDate("mmdd",day )];
+				var thisYear = $.datepicker.formatDate("yy", day);
+				// exist holiday?
+				if (holiday) {
+					if(thisYear == holiday.year || holiday.year == "") {
+						result =  [false, "date-holiday", holiday.title];
+					}
+				}
+				if(!result) {
+					switch (day.getDay()) {
+						case 0: // is sunday?
+							result = [false, "date-sunday"];
+							break;
+						case 6: // is saturday?
+							result = [true, "date-saturday"];
+							break;
+						default:
+							result = [true, ""];
+							break;
+					}
+				}
+				return result;
+			},
+			onSelect: function(dateText) {
+				var date = $(this).datepicker('getDate');
+				var dayOfWeek = date.getUTCDay();
+				$txtDate.text(dateText +'('+ weeks[dayOfWeek] +')');
+				
+			}
+			
+		});//데이트피커
+		
+		$('.i_radio').click(function(){
+			$txtTime.text($(this).val());
+		});
+	});
+	</script>
+</body>
+</html>

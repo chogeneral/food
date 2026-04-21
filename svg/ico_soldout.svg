@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100px" height="100px" viewBox="0 0 100 100" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 48.2 (47327) - http://www.bohemiancoding.com/sketch -->
+    <title>ic_soldout</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ic_soldout">
+            <g id="Group" transform="translate(14.000000, 14.000000)">
+                <circle id="Oval" fill-opacity="0.8" fill="#333333" cx="36" cy="36" r="36"></circle>
+                <text id="SOLD-OUT" font-family="NotoSansCJKkr-Bold, Noto Sans CJK KR" font-size="16" font-weight="bold" line-spacing="19" fill="#FFFFFF">
+                    <tspan x="15" y="36">SOLD</tspan>
+                    <tspan x="19.336" y="55">OUT</tspan>
+                </text>
+            </g>
+        </g>
+    </g>
+</svg>

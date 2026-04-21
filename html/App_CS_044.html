@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/jquery-ui.css">
+</head>
+
+<body>
+	<div class="wrap">
+		<!------------------ header01 ------------------>
+		<header class="header01">
+			<h1 class="top_logo">
+				1:1 문의
+			</h1><!-- top_logo -->
+			<div class="side_wrap">
+				<a href="App_CS_042.html" class="btn_sidemenu"><span class="blind">이전메뉴로 가기</span></a>
+			</div><!-- side_wrap -->
+		</header><!-- header01 -->
+		<!------------------ //header01 ------------------>
+		<hr />
+
+		<form action="#">
+			<fieldset class="srch">
+				<legend>1:1 문의 수정</legend>
+				<!------------------ content ------------------>
+				<section class="content">
+					<article class="inquery_write">
+						<div class="write_lst_cont">
+							<ul class="write_lst">
+								<li>
+									<div class="form_input_bx">
+										<label for="type_sel" class="write_lst_tit">구분</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+										<div class="form_input">
+											<span class="select_type">
+												<select id="type_sel">
+													<option>선택하세요.</option>
+													<option selected>상품관련</option>
+												</select>
+											</span>
+										</div><!-- form_input -->
+									</div><!-- form_input_bx -->
+								</li>
+								<li>
+									<div class="form_input_bx">
+										<label for="input_tit" class="write_lst_tit">제목</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+										<div class="form_input">
+											<span class="input_type">
+												<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+												<input id="input_tit" type="text" value="한우 우거지국 질문입니다." />
+											</span>
+										</div><!-- form_input -->
+									</div><!-- form_input_bx -->
+								</li>
+								<li>
+									<div class="form_input_bx">
+										<label for="text_input" class="write_lst_tit">문의내용</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+										<div class="form_input">
+											<span class="textarea_type">
+												<textarea cols="50" rows="5" id="text_input">안녕하세요 한우 우거지국 유통기한이 얼마나 되나요?</textarea> 
+											</span><!-- textarea_type -->
+										</div><!-- form_input -->
+									</div><!-- form_input_bx -->
+								</li>
+							</ul><!-- write_lst -->
+							<a href="javascript:;" data-modal-target=".pop_mod" class="btn_black btn_mod">수정완료</a>
+						</div><!-- cont -->
+					</article><!-- inquery_write -->
+				</section><!-- content -->
+				
+				<!-- 수정완료 모달팝업 -->
+				<div class="layer pop_mod">
+					<div class="bg">&nbsp;</div>
+					<section class="pop_layer">
+						<article class="pop_content">
+							<strong class="pop_tit">수정완료</strong>
+							<div class="pop_cont">
+								<p class="pop_txt">
+									1:1 수정문의가 완료되었습니다.
+								</p><!-- pop_txt -->
+							</div><!-- pop_cont -->
+							<a href="App_CS_042.html" class="btn_pop">확인</a>
+						</article><!-- pop_content -->
+					</section><!-- pop_layer01 -->
+				</div>
+				<!-- //수정완료 모달팝업 -->
+			</fieldset>
+		</form>
+	</div><!-- wrap -->
+</body>
+</html>

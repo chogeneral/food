@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/jquery-ui.css">
+</head>
+
+<body>
+	<div class="wrap">
+		<!------------------ header01 ------------------>
+		<header class="header01">
+			<h1 class="top_logo">
+				로그인
+			</h1><!-- top_logo -->
+			<div class="side_wrap">
+				<a href="App_Main_010.html" class="btn_sidemenu"><span class="blind">이전메뉴로 가기</span></a>
+			</div><!-- side_wrap -->
+		</header><!-- header01 -->
+		<!------------------ //header01 ------------------>
+		<hr />
+		<form action="#">
+			<fieldset class="srch">
+				<legend>로그인</legend>
+				<!------------------ content ------------------>
+				<section class="content">
+					<div class="cont">
+						<article class="login_form">
+							<ul class="login_lst">
+								<li>
+									<span class="input_type">
+										<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+										<input type="text" placeholder="아이디 (이메일주소)"/>
+									</span>
+								</li>
+								<li>
+									<span class="input_type">
+										<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+										<input type="password" placeholder="비밀번호"/>
+									</span>
+								</li>
+							</ul><!-- login_lst -->
+							<div class="login_save_bx">
+								<label class="check_type">
+									<input id="" class="" value="" type="checkbox" />
+									<span class="txt">아이디 저장</span>
+								</label> 
+								<ul class="btn_rgt">
+									<li><a href="App_Account_020.html" class="btn_white">아이디찾기</a></li>
+									<li><a href="App_Account_030.html" class="btn_white">비밀번호찾기</a></li>
+								</ul>
+							</div>
+							<a href="App_Main_010.html" class="btn_black">로그인하기</a>
+						</article><!-- login_form -->
+						<article class="sns_login_bx">
+							<h2 class="bold_tit">SNS 로그인</h2>
+							<ul class="sns_login_lst">
+								<li>
+									<a href="#" class="btn_naver">네이버로 로그인하기</a>
+								</li>
+								<li>
+									<a href="#" class="btn_kakao">카카오로 로그인하기</a>
+								</li>
+							</ul><!-- sns_login_lst -->
+						</article><!-- sns_login_bx -->
+						<article class="member_login_bx">
+							<h2 class="bold_tit">회원가입</h2>
+							<a href="App_Account_050.html" class="btn_white01">이메일 회원가입하기</a>
+						</article><!-- member_login_bx -->
+					</div><!-- cont -->
+				</section><!-- content -->
+				<!------------------ //content ------------------>
+
+				
+			</fieldset>
+		</form>
+	</div><!-- wrap -->
+	
+	<script type="text/javascript">
+		$(function(){
+			$('.input_type').each(function(){
+				var inp = $(this).find('[type="text"],[type="password"]');
+				$(this).find('.reset_input').click(function(){
+				console.log(inp.length);
+					inp.val('');
+					return false;
+				});
+			});
+			
+		});
+	</script>
+</body>
+</html>

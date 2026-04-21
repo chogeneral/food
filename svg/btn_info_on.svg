@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="66px" height="19px" viewBox="0 0 66 19" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 48.2 (47327) - http://www.bohemiancoding.com/sketch -->
+    <title>Artboard</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M148.8,16 L152,0 L208,0 L211.733333,16 L360,16 L360,92 L0,92 L0,16 L148.8,16 Z" id="path-1"></path>
+        <filter x="-2.2%" y="-6.5%" width="104.4%" height="117.4%" filterUnits="objectBoundingBox" id="filter-2">
+            <feMorphology radius="1" operator="dilate" in="SourceAlpha" result="shadowSpreadOuter1"></feMorphology>
+            <feOffset dx="0" dy="2" in="shadowSpreadOuter1" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.16 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Artboard">
+            <g id="btn_option-close" transform="translate(-147.000000, 3.000000)">
+                <g id="bg_btn_option_close">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                    <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-1"></use>
+                    <path stroke="#EBEBEB" stroke-width="1" d="M148.390098,15.5 L151.590098,-0.5 L208.396764,-0.5 L212.130097,15.5 L360.5,15.5 L360.5,92.5 L-0.5,92.5 L-0.5,15.5 L148.390098,15.5 Z"></path>
+                </g>
+                <g id="btn_up" transform="translate(168.000000, 0.000000)">
+                    <rect id="btn_up_area" x="0" y="0" width="24" height="24"></rect>
+                    <g id="ic_up">
+                        <g id="ic_up_red">
+                            <rect id="bounce" x="0" y="0" width="24" height="24"></rect>
+                            <path d="M9.53940936,15.9811828 C9.39800775,15.9811828 9.25623403,15.9278872 9.14757806,15.8216659 C8.92803346,15.6066326 8.92542869,15.2550292 9.14162431,15.0362948 L14.6399142,9.48096007 L9.14162431,3.92562534 C8.92542869,3.70726108 8.92803346,3.35565762 9.14757806,3.14062434 C9.36749477,2.92559106 9.72099879,2.92855193 9.9368223,3.14654608 L15.8209897,9.09160549 C16.0345806,9.3077491 16.0345806,9.65417104 15.8209897,9.87031464 L9.9368223,15.8153741 C9.82779421,15.9256665 9.68341573,15.9811828 9.53940936,15.9811828" id="6A" fill="#4C453B" transform="translate(12.500000, 9.481183) rotate(-90.000000) translate(-12.500000, -9.481183) "></path>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

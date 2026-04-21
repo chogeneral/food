@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0, user-scalable=no">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/jquery-ui.css">
+	
+</head>
+
+<body>
+	<div class="wrap">
+		<!------------------ header01 ------------------>
+		<header class="header01">
+			<h1 class="top_logo">
+				배달신청
+			</h1><!-- top_logo -->
+			<div class="side_wrap">
+				<a href="App_Item_010.html" class="btn_sidemenu"><span class="blind">이전메뉴로 가기</span></a>
+			</div><!-- side_wrap -->
+		</header><!-- header01 -->
+		<!------------------ //header01 ------------------>
+		<hr />
+		<!------------------ content ------------------>
+		<section class="content">
+			<form action="#">
+				<fieldset class="srch">
+					<legend>배달신청</legend>
+					<ol class="view_lst_bx">
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">1. 주문 상품</h2>
+								<ul class="thum_info_lst">
+									<li>
+										<div class="thum_info_bx">
+											<img src="../images/thumnail.jpg" alt="" class="prd_img">
+											<div class="prd_rgt_bx">
+												<strong class="prd_tit">[밑반찬] 호박볶음</strong>
+												<ul class="prd_info">
+													<li>
+														<strong class="tit">수랑</strong>
+														<span class="txt">1개</span>
+													</li>
+													<li>
+														<strong class="tit">금액</strong>
+														<span class="txt red_txt">3,900원</span>
+													</li>
+												</ul><!-- prd_info -->
+											</div><!-- prd_rgt_bx -->
+										</div><!-- thum_info_bx -->
+									</li>
+									<li>
+										<div class="thum_info_bx">
+											<img src="../images/thumnail.jpg" alt="" class="prd_img">
+											<div class="prd_rgt_bx">
+												<strong class="prd_tit">[밑반찬] 호박볶음호박볶음호박볶음호박볶음호박볶음호박볶음</strong>
+												<ul class="prd_info">
+													<li>
+														<strong class="tit">수랑</strong>
+														<span class="txt">1개</span>
+													</li>
+													<li>
+														<strong class="tit">금액</strong>
+														<span class="txt red_txt">3,900원</span>
+													</li>
+												</ul><!-- prd_info -->
+											</div><!-- prd_rgt_bx -->
+										</div><!-- thum_info_bx -->
+									</li>
+								</ul><!-- thum_info_lst -->
+								<div class="all_order_pay">
+									<strong class="tit">총 주문 금액</strong>
+									<span class="red_txt">7,600원</span>
+								</div><!-- all_order_pay -->
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">2. 배달받는 날짜 선택</h2>
+								<p class="pickup_info_txt">모든 상품은 선택하신 날짜의 오후 4시에 일괄 배달됩니다.</p>
+								<div class="time_bx">
+									<a href="javascript:;" class="time_txt">
+										<span class="time">17.12.06(수) 14:00</span>
+										<span class="ico"><img src="../svg/ico_calender.svg" alt="시간선택"></span>
+									</a>
+								</div><!-- time_bx -->
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<article class="order_bx">
+								<h2 class="order_tit">3. 배달 정보 입력</h2>
+								<div class="order_info_cont">
+									<div class="tab_type">
+										<ul class="tabs">
+											<li class="active" rel="tab1"><a href="javascript:;">기본 주소</a></li>
+											<li rel="tab2"><a href="javascript:;">배달 주소 목록</a></li>
+											<li rel="tab3"><a href="javascript:;">신규 입력</a></li>
+										</ul><!-- tabs -->
+										<div class="tab_container">
+											<div id="tab1" class="tab_content">
+												<ul class="shop_info_lst">
+													<li>
+														<strong class="tit">이름</strong>
+														<span class="txt">홍길동</span>
+													</li>
+													<li>
+														<strong class="tit">휴대폰 번호</strong>
+														<span class="txt">
+															02-111-1111
+														</span>
+													</li>
+													<li class="add_li">
+														<strong class="tit">주소</strong>
+														<span class="txt">
+															<span class="add_nm">(12345)</span>
+															<span class="add_txt01">서울특별시 동작구 동작대로29길 36</span>
+															<span class="add_txt02">영동 수지아파트 123호</span>
+														</span>
+													</li>
+												</ul>
+											</div><!-- //기본 주소 -->
+											<div id="tab2" class="tab_content"><!-- //배달 주소 목록 -->
+												<div class="write_bx">
+													<ul class="write_lst">
+														<li>
+															<div class="form_input_bx">
+																<label for="id_input" class="write_lst_tit">주소선택</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+																<div class="form_input">
+																	<span class="select_type">
+																		<select>
+																			<option>선택하세요</option>
+																		</select>
+																	</span>
+																</div><!-- form_input -->
+															</div><!-- form_input_bx -->
+														</li>
+													</ul><!-- write_lst -->
+													<ul class="shop_info_lst tab02_lst">
+														<li>
+															<strong class="tit">이름</strong>
+															<span class="txt">홍길동</span>
+														</li>
+														<li>
+															<strong class="tit">휴대폰 번호</strong>
+															<span class="txt">
+																02-111-1111
+															</span>
+														</li>
+														<li class="add_li">
+															<strong class="tit">주소</strong>
+															<span class="txt">
+																<span class="add_nm">(12345)</span>
+																<span class="add_txt01">서울특별시 동작구 동작대로29길 36</span>
+																<span class="add_txt02">영동 수지아파트 123호</span>
+															</span>
+														</li>
+													</ul>
+												</div><!-- write_bx -->
+											</div>
+											<div id="tab3" class="tab_content">
+												<div class="write_bx">
+													<ul class="write_lst">
+														<li>
+															<div class="form_input_bx">
+																<label for="id_nick" class="write_lst_tit">주소 별명</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+																<div class="form_input">
+																	<span class="input_type">
+																		<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																		<input id="id_nick" type="text" placeholder="예) 우리집"/>
+																	</span>
+																</div><!-- form_input -->
+															</div><!-- form_input_bx -->
+														</li>
+														<li>
+															<div class="form_input_bx">
+																<label for="id_name" class="write_lst_tit">이름</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+																<div class="form_input">
+																	<span class="input_type">
+																		<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																		<input id="id_name" type="text" />
+																	</span>
+																</div><!-- form_input -->
+															</div><!-- form_input_bx -->
+														</li>
+														<li>
+															<div class="form_input_bx">
+																<label for="id_phone" class="write_lst_tit">휴대폰 번호</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+																<div class="form_input">
+																	<span class="input_type">
+																		<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																		<input id="id_phone" type="password" />
+																	</span>
+																</div><!-- form_input -->
+															</div><!-- form_input_bx -->
+														</li>
+														<li>
+															<div class="form_input_bx">
+																<label for="id_add" class="write_lst_tit">주소</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+																<div class="form_input">
+																	<div class="btn_form_bx btn_add_form">
+																		<span class="input_type">
+																			<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																			<input id="id_add" type="text" />
+																		</span>
+																		<a href="javascript:;" class="btn_gray btn_form">우편번호 찾기</a>
+																	</div>
+																	<div class="form_input form_mb">
+																		<span class="input_type">
+																			<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																			<input id="" type="password" />
+																		</span>
+																	</div><!-- form_input -->
+																	<div class="form_input">
+																		<span class="input_type">
+																			<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+																			<input id="" type="password" placeholder="상세주소"/>
+																		</span>
+																	</div><!-- form_input -->
+																	<div class="btn_add_bx">
+																		<a href="javascript:;" class="btn_black01">저장</a>
+																	</div><!-- btn_add_bx -->
+																</div><!-- form_input -->
+															</div><!-- form_input_bx -->
+														</li>
+													</ul><!-- write_lst -->
+												</div><!-- write_bx -->
+											</div><!-- //신규 입력 -->
+										</div><!-- tab_container -->
+									</div><!-- tab_guide -->
+									<div class="order_lst_text">
+										<label class="order_lst_tit">기타 요청사항</label>
+										<div class="textarea_type">
+											<textarea class="i_text" cols="50" rows="5" placeholder="배달시 유의사항과 같은 기타 요청사항을 입력해주세요."></textarea> 
+										</div><!-- textarea_type -->
+									</div><!-- order_lst_text -->
+								</div><!-- order_info_cont -->
+							<article><!-- order_bx -->
+						</li>
+						<li>
+							<div class="btn_view_bx"><a href="App_Order_020.html" class="btn_black02">선택완료</a></div>
+						</li>
+					</ol><!-- view_lst_bx -->
+					<!-- 픽업시간선택 모달팝업 -->
+					<section class="pop_layer pop_time_select">
+						<article class="pop_content">
+							<strong class="pop_tit">배달 날짜 선택</strong>
+							<div class="pop_time_cont">
+								<!-- 데이트 피커 -->
+								<div class="datepicker"></div>
+								<!-- //데이트 피커 -->
+								<ul class="date_notice_lst">
+									<li>배달일은 주문일 기준 <span class="red_txt">30 이내</span>선택이 가능합니다.</li>
+									<li>당일 배달시 <span class="red_txt">2시간 이후</span>부터 배달이 가능합니다.</li>
+								</ul><!-- date_notice_lst -->
+								<div class="rdo_time_bx">
+									<ul class="rdo_time_lst">
+										<li>
+											<span class="rdo_time disabeld"><!-- 라디오버튼 disabled시 class명 .disabeld 삽입 -->
+												<label class="time_label">
+													<span class="time_txt">12:00</span>
+													<input id="time_rdo01" class="i_radio" name="time_rdo" value="12:00" type="radio" disabled />
+												</label>
+											</span>
+										</li>
+										<li>
+											<span class="rdo_time disabeld"><!-- 라디오버튼 disabled시 class명 .disabeld 삽입 -->
+												<label class="time_label">
+													<span class="time_txt">13:00</span>
+													<input id="time_rdo02" class="i_radio" name="time_rdo" value="13:00" type="radio" disabled />
+												</label>
+											</span>
+										</li>
+										<li>
+											<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+												<label class="time_label">
+													<span class="time_txt">14:00</span>
+													<input id="time_rdo03" class="i_radio" name="time_rdo" value="14:00" type="radio" />
+												</label>
+											</span>
+										</li>
+										<li>
+											<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+												<label class="time_label">
+													<span class="time_txt">15:00</span>
+													<input id="time_rdo04" class="i_radio" name="time_rdo" value="15:00" type="radio" />
+												</label>
+											</span>
+										</li>
+										<li>
+											<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+												<label class="time_label">
+													<span class="time_txt">16:00</span>
+													<input id="time_rdo05" class="i_radio" name="time_rdo" value="16:00" type="radio" />
+												</label>
+											</span>
+										</li>
+										<li>
+											<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+												<label class="time_label">
+													<span class="time_txt">17:00</span>
+													<input id="time_rdo06" class="i_radio" name="time_rdo" value="17:00" type="radio" />
+												</label>
+											</span>
+										</li>
+										<li>
+											<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+												<label class="time_label">
+													<span class="time_txt">18:00</span>
+													<input id="time_rdo07" class="i_radio" name="time_rdo" value="18:00" type="radio" />
+												</label>
+											</span>
+										</li>
+										<li>
+											<span class="rdo_time active"><!-- 라디오버튼 체크 가능시에 class명 .active 삽입 -->
+												<label class="time_label">
+													<span class="time_txt">19:00</span>
+													<input id="time_rdo08" class="i_radio" name="time_rdo" value="19:00" type="radio" />
+												</label>
+											</span>
+										</li>
+									</ul><!-- rdo_time_lst -->
+								</div><!-- rdo_time_bx -->
+								<dl class="pop_time_info">
+									<dt>상품 픽업 시간</dt>
+									<dd>
+										<span class="today blue_txt">17.12.06(수) 16:00</span>
+										<span class="time"></span>
+									</dd>
+								</dl><!-- pop_time_info -->
+							</div><!-- pop_time_cont -->
+							<a href="javascript:;" class="btn_pop">선택완료</a>
+							<a href="javascript:;" class="pop_close"><span class="blind">팝업닫기</span></a>
+						</article><!-- pop_content -->
+					</section><!-- pop_layer01 -->
+					<!-- //픽업시간선택 모달팝업 -->
+
+					<!-- 신규 입력한 배달하지 않고 저장할 경우 모달팝업 -->
+					<section class="pop_layer pop_new_add">
+						<article class="pop_content">
+							<strong class="pop_tit">배송지 저장</strong>
+							<div class="pop_cont">
+								<p class="pop_txt">
+									새로 입력하신 배송지를 <br />
+									저장하지 않았습니다. <br />
+									저장하지 않고 주문하시겠습니까?
+								</p><!-- pop_txt -->
+							</div><!-- pop_cont -->
+							<ul class="btn_pop_lst">
+								<li><a href="javascript:;" class="btn_pop">취소</a></li>
+								<li><a href="App_Pay_020.html" class="btn_pop">확인</a></li>
+							</ul><!-- btn_pop_lst -->
+						</article><!-- pop_content -->
+					</section><!-- pop_layer01 -->
+					<!-- 신규 입력한 배달하지 않고 저장할 경우 모달팝업 -->
+
+					<!-- 우편번호 찾기 모달팝업 -->
+					<section class="pop_layer pop_add_find">
+						<article class="pop_content">
+							<strong class="pop_tit">주소 검색</strong>
+							<div class="add_pop_cont">
+								<div class="add_srh_bx">
+									<input id="" class="add_input" type="text" placeholder="지번, 도로명, 건물명으로 검색"/>
+									<a href="javascript:;" class="btn_add_srh">검색</a>
+								</div><!-- add_srh_bx -->
+								<div class="pop_result_bx">
+									<strong class="add_tit">주소 검색 결과 <span class="blue_txt">'신도림'</span></strong>
+									<div class="add_result_lst">
+										<div class="iscoll">
+											<div class="iscoll_bx">
+												<ul>
+													<li>
+														<a href="#" class="add_lnk">
+															<dl>
+																<dt>신도림</dt>
+																<dd>
+																	구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+																</dd>
+															</dl>
+														</a>
+													</li>
+													<li>
+														<a href="#" class="add_lnk">
+															<dl>
+																<dt>신도림신도림신도림신</dt>
+																<dd>
+																	구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+																</dd>
+															</dl>
+														</a>
+													</li>
+													<li>
+														<a href="#" class="add_lnk">
+															<dl>
+																<dt>신도림</dt>
+																<dd>
+																	구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+																</dd>
+															</dl>
+														</a>
+													</li>
+													<li>
+														<a href="#" class="add_lnk">
+															<dl>
+																<dt>신도림</dt>
+																<dd>
+																	구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+																</dd>
+															</dl>
+														</a>
+													</li>
+													<li>
+														<a href="#" class="add_lnk">
+															<dl>
+																<dt>신도림</dt>
+																<dd>
+																	구로구 신도림동 460-12 신도림역 [1호선] <br />[도로명] 새말로 117-21
+																</dd>
+															</dl>
+														</a>
+													</li>
+												</ul>
+											</div><!-- iscoll_bx -->
+										</div><!-- add_result_lst -->
+									</div><!-- add_result_lst -->
+								</div><!-- pop_result_bx -->
+							</div><!-- add_pop_cont -->
+							<a href="javascript:;" class="pop_close"><span class="blind">팝업닫기</span></a>
+						</article><!-- pop_content -->
+					</section><!-- pop_layer01 -->
+					<!-- 우편번호 찾기 모달팝업 -->
+
+				</fieldset>
+			</form>
+		</section><!-- content -->
+		<!------------------ //content ------------------>
+	</div><!-- wrap -->
+	<script>
+	$(function(){
+		var holidays = {
+			"0101":{type:0, title:"신정", year:""},
+			"0301":{type:0, title:"삼일절", year:""},
+			"0505":{type:0, title:"어린이날", year:""},
+			"0606":{type:0, title:"현충일", year:""},
+			"0815":{type:0, title:"광복절", year:""},
+			"1003":{type:0, title:"개천절", year:""},
+			"1009":{type:0, title:"한글날", year:""},
+			"1225":{type:0, title:"크리스마스", year:""},
+		 
+			"0209":{type:0, title:"설날", year:"2013"},
+			"0210":{type:0, title:"설날", year:"2013"},
+			"0211":{type:0, title:"설날", year:"2013"},
+			"0918":{type:0, title:"추석", year:"2013"},
+			"0919":{type:0, title:"추석", year:"2013"},
+			"0920":{type:0, title:"추석", year:"2013"},
+			"0517":{type:0, title:"석가탄신일", year:"2013"}
+		};//데이트피커 휴일 지정
+
+		$('.datepicker').datepicker({
+			dayNamesMin: ['일', '월', '화', '수', '목', '금', '토'], // 요일
+			monthNames : ['01월', '02월', '03월', '04월', '05월', '06월', '07월', '08월', '09월', '10월', '11월', '12월'],//월
+			monthNamesShort : ['01월', '02월', '03월', '04월', '05월', '06월', '07월', '08월', '09월', '10월', '11월', '12월'], //월  
+			dateFormat: 'yy.m.d',//일 형식
+			showMonthAfterYear: true,//다음달표시
+			showOtherMonths: true,//이전달표시
+			firstDay:0,//월을 일요일부터 달로 뿌려줌
+			 minDate: 0,
+			dateFomat:"yy mm dd",
+			beforeShowDay: function(day) {
+				var result;
+				// 포맷에 대해선 다음 참조(http://docs.jquery.com/UI/Datepicker/formatDate)
+				var holiday = holidays[$.datepicker.formatDate("mmdd",day )];
+				var thisYear = $.datepicker.formatDate("yy", day);
+				// exist holiday?
+				if (holiday) {
+					if(thisYear == holiday.year || holiday.year == "") {
+						result =  [false, "date-holiday", holiday.title];
+					}
+				}
+				if(!result) {
+					switch (day.getDay()) {
+						case 0: // is sunday?
+							result = [false, "date-sunday"];
+							break;
+						case 6: // is saturday?
+							result = [true, "date-saturday"];
+							break;
+						default:
+							result = [true, ""];
+							break;
+					}
+				}
+				return result;
+			}
+		});//데이트피커
+
+		var pop_login = layerUI(".pop_time_select");
+		$(".time_bx .time_txt").click(function(){
+			pop_login.show(); //레이어 띄움
+			$("html").bind('touchmove', function(e){e.preventDefault()});//스크롤막기
+		});
+		
+		var $time = $(".time_bx .time_txt .time")
+		var $pickupTime = $(".time_bx .time_txt .pickup_time")
+		var $timepop = $('.pop_time_info .time');
+		var $today = $('.pop_time_info .today');
+		$(".pop_layer .btn_pop, .pop_layer .pop_close").click(function(){
+			pop_login.hide(); //레이어 닫음
+			$("html").unbind('touchmove'); //스크롤 막기 해제
+			$("body").css("overflow-y","hidden");
+			if($(this).hasClass('btn_pop')){
+				$time.text($timepop.text());
+				$pickupTime.val($timepop.text());
+			}
+		});
+		//픽업시간선택 모달팝업
+
+		var pop_add = layerUI(".pop_new_add");
+		$(".btn_add_bx .btn_black01").click(function(){
+			pop_add.show(); //레이어 띄움
+			$("html").bind('touchmove', function(e){e.preventDefault()});//스크롤막기
+			$("body").css("overflow-y","hidden");
+		});
+		$(".pop_layer .btn_pop").click(function(){
+			pop_add.hide(); //레이어 닫음
+			$("html").unbind('touchmove'); //스크롤 막기 해제
+			$("body").css("overflow-y","auto");
+		});
+		//신규 입력한 배달하지 않고 저장할 경우 모달팝업
+	});
+	</script>
+</body>
+</html>

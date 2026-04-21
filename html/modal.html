@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+	<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+<style type="text/css">
+	#wrap{width: 1046px; margin: 0 auto; }
+	.q{font-size: 15px; font-weight: bold; color: #a90101; padding: 10px 0 0 0;}
+	.guide_tit{display: block; width: auto; padding: 0 0 0 10px; margin: 10px 0; height: 30px; line-height: 30px; background-color: #333; font-size: 14px; font-weight: bold; color: #fff;}
+	xmp{display: none;}
+	.lnb{position:static;}
+</style>
+</head>
+<body>
+
+<!-- wrap -->
+<div id="wrap">
+	<strong class="guide_tit">모달</strong>
+	<xmp>
+		<a href="javascript:;" data-modal-target=".popup" class="btn_gray">우편번호 찾기</a><!-- data-modal-target 값과 .layer 클래스명의 div의 추가 클래스명/아이디값이 매칭되어야함 -->
+		<!-- 우편번호 찾기 모달팝업 -->
+		<div class="layer popup"><!-- data-modal-target 값과 .layer 클래스명의 div의 추가 클래스명/아이디값이 매칭되어야함 -->
+			<div class="bg">&nbsp;</div>
+			<section class="pop_layer pop_add_find"><!-- data-id="#popup_1 / id= popup_1 / id= layer1 숫자가 매칭 되어야함....// 모달 노출시 btn_modal -->
+				<article class="pop_content">
+					<strong class="pop_tit">주소 검색</strong>
+					<div class="add_pop_cont">
+						<div class="add_srh_bx">
+							<input id="" class="add_input" type="text" placeholder="지번, 도로명, 건물명으로 검색"/>
+							<a href="javascript:;" class="btn_add_srh">검색</a>
+						</div><!-- add_srh_bx -->
+						<div class="pop_result_bx">
+							<strong class="add_tit">주소 검색 결과 <span class="blue_txt">'신도림'</span></strong>
+							<div class="add_result_lst">
+								<!-- 우편번호 검색 결과 값 -->
+								<div class="iscoll">
+									<div class="iscoll_bx">
+										<ul>
+											<li>
+												<a href="javascript:;" class="add_lnk">
+													<span class="add_nm">우편번호 08797</span>
+													<ul class="add_result_txt">
+														<li><span class="blue_txt">[지번]</span>서울특별시 구로구 신도림동 694 신도림 크라운빌</li>
+														<li><span class="blue_txt">[도로명]</span>서울특별시 구로구 경인로 61길 21</li>
+													</ul><!-- add_result_txt -->
+												</a>
+											</li>
+											<li>
+												<a href="javascript:;" class="add_lnk">
+													<span class="add_nm">우편번호 08797</span>
+													<ul class="add_result_txt">
+														<li><span class="blue_txt">[지번]</span>서울특별시 구로구 신도림동 694 신도림 크라운빌</li>
+														<li><span class="blue_txt">[도로명]</span>서울특별시 구로구 경인로 61길 21</li>
+													</ul><!-- add_result_txt -->
+												</a>
+											</li>
+											<li>
+												<a href="javascript:;" class="add_lnk">
+													<span class="add_nm">우편번호 08797</span>
+													<ul class="add_result_txt">
+														<li><span class="blue_txt">[지번]</span>서울특별시 구로구 신도림동 694 신도림 크라운빌</li>
+														<li><span class="blue_txt">[도로명]</span>서울특별시 구로구 경인로 61길 21</li>
+													</ul><!-- add_result_txt -->
+												</a>
+											</li>
+											<li>
+												<a href="javascript:;" class="add_lnk">
+													<span class="add_nm">우편번호 08797</span>
+													<ul class="add_result_txt">
+														<li><span class="blue_txt">[지번]</span>서울특별시 구로구 신도림동 694 신도림 크라운빌</li>
+														<li><span class="blue_txt">[도로명]</span>서울특별시 구로구 경인로 61길 21</li>
+													</ul><!-- add_result_txt -->
+												</a>
+											</li>
+											<li>
+												<a href="javascript:;" class="add_lnk">
+													<span class="add_nm">우편번호 08797</span>
+													<ul class="add_result_txt">
+														<li><span class="blue_txt">[지번]</span>서울특별시 구로구 신도림동 694 신도림 크라운빌</li>
+														<li><span class="blue_txt">[도로명]</span>서울특별시 구로구 경인로 61길 21</li>
+													</ul><!-- add_result_txt -->
+												</a>
+											</li>
+											<li>
+												<a href="javascript:;" class="add_lnk">
+													<span class="add_nm">우편번호 08797</span>
+													<ul class="add_result_txt">
+														<li><span class="blue_txt">[지번]</span>서울특별시 구로구 신도림동 694 신도림 크라운빌</li>
+														<li><span class="blue_txt">[도로명]</span>서울특별시 구로구 경인로 61길 21</li>
+													</ul><!-- add_result_txt -->
+												</a>
+											</li>
+										</ul>
+									</div><!-- iscoll_bx -->
+								</div><!-- add_result_lst -->
+								<!-- //우편번호 검색 결과 값 -->
+							</div><!-- add_result_lst -->
+						</div><!-- pop_result_bx -->
+					</div><!-- add_pop_cont -->
+					<a href="javascript:;" class="pop_close"><span class="blind">팝업닫기</span></a>
+				</article><!-- pop_content -->
+			</section><!-- pop_layer01 -->
+		</div>
+		<!-- //우편번호 찾기 모달팝업 -->
+
+		<a href="javascript:;"  data-modal-target=".popup_type" class="btn_gray">우편번호 찾기</a><!-- data-modal-target 값과 .layer 클래스명의 div의 추가 클래스명/아이디값이 매칭되어야함 -->
+		<!-- 우편번호 찾기 모달팝업 -->
+		<div class="layer popup_type"><!-- data-modal-target 값과 .layer 클래스명의 div의 추가 클래스명/아이디값이 매칭되어야함 -->
+			<div class="bg">&nbsp;</div>
+			<section class="pop_layer pop_add_find">
+				<article class="pop_content">
+					<strong class="pop_tit">주소 검색</strong>
+					<div class="add_pop_cont">
+						<div class="add_srh_bx">
+							<input id="" class="add_input" type="text" placeholder="지번, 도로명, 건물명으로 검색"/>
+							<a href="javascript:;" class="btn_add_srh">검색</a>
+						</div><!-- add_srh_bx -->
+						<div class="pop_result_bx">
+							<strong class="add_tit">주소 검색 결과 <span class="blue_txt">'신도림'</span></strong>
+							<div class="add_result_lst">
+								<!-- 우편번호 검색 결과 값 -->
+								<p class="no_data">지번, 도로명, 건물명 등을 검색해주세요.</p>
+								<!-- //우편번호 검색 결과 값 -->
+							</div><!-- add_result_lst -->
+						</div><!-- pop_result_bx -->
+					</div><!-- add_pop_cont -->
+					<a href="javascript:;" class="pop_close"><span class="blind">팝업닫기</span></a>
+				</article><!-- pop_content -->
+			</section><!-- pop_layer01 -->
+		</div>
+		<!-- //우편번호 찾기 모달팝업 -->
+	</xmp>
+</div>
+<!-- //footer_wrap -->
+<script type="text/javascript">
+$(".guide_tit, .guide_tit01").each(function(){
+	var obj = $(this).next("xmp");
+	if(!obj.length) return;
+	var btn = '<p class="btn_code" style="float: right;"><a href="#" style="font-size: 13px; background-color: #666; color: #fff;">소스보기</a></p>';
+	var code = '<xmp class="code" style="display: none; overflow: hidden; overflow-x: auto; width: 100%; height: 1px; border: 1px solid #999; padding-bottom: 20px; background-color: #333; color: #fff;">'+obj.html()+'</xmp>';
+	$(this).append(btn);
+	$(this).after(code);
+	$(this).next().after(obj.html());
+});
+$(".btn_code a").click(function(){
+	var obj = $(this).parent().parent().next();
+	if(obj.is(":hidden")){
+		obj.show().height(obj[0].scrollHeight);
+	}else{
+		obj.hide();
+	}
+	return false;
+});
+</script>
+</body>
+</html>

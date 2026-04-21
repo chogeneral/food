@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+	<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+<style type="text/css">
+	#wrap{width: 1046px; margin: 0 auto; }
+	.q{font-size: 15px; font-weight: bold; color: #a90101; padding: 10px 0 0 0;}
+	.guide_tit{display: block; width: auto; padding: 0 0 0 10px; margin: 10px 0; height: 30px; line-height: 30px; background-color: #333; font-size: 14px; font-weight: bold; color: #fff;}
+	xmp{display: none;}
+	.lnb{position:static;}
+</style>
+</head>
+<body>
+
+<!-- wrap -->
+<div id="wrap">
+	<strong class="guide_tit">인풋박스</strong>
+	<xmp>
+		<span class="input_type">
+			<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+			<input id="" type="text" placeholder="아이디 (이메일주소)"/>
+		</span>
+	</xmp>
+
+	<strong class="guide_tit">인풋박스 - 우측에 버튼 있는 경우</strong>
+	<xmp>
+		<div class="btn_form_bx">
+			<span class="input_type">
+				<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+				<input id="" type="text" placeholder="휴대폰 번호 ('-'없이 입력)"/>
+			</span>
+			<a href="javascript:;" class="btn_gray btn_form">인증번호 발송</a>
+		</div>
+
+		<div class="btn_form_bx">
+			<span class="input_type">
+				<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+				<input id="" type="text" placeholder="인증번호 입력"/>
+			</span>
+			<a href="javascript:;" class="btn_black01 btn_form">확인</a>
+		</div>
+	</xmp>
+
+	<strong class="guide_tit">인풋박스 - 활성화시에</strong>
+	<xmp>
+		<!-- 인풋박스 활성화시에 class명 .input_type에 class명 hover 삽입 -->
+		<span class="input_type hover">
+			<a href="javascript:;" class="reset_input">
+				<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+				<span class="blind">인풋영역 초기화하기</span>
+			</a>
+			<input id="" type="test" placeholder="비밀번호 8~16자리 영문,숫자 포함"/>
+		</span>
+	</xmp>
+
+	<strong class="guide_tit">셀렉트박스</strong>
+	<xmp>
+		<span class="select_type">
+			<select>
+				<option>@naver.com</option>
+			</select>
+		</span>
+	</xmp>
+
+	<strong class="guide_tit">체크박스</strong>
+	<xmp>
+		<span class="check_type">
+			<input id="" class="" value="" type="checkbox" />
+		</span>
+	</xmp>
+	
+	<strong class="guide_tit">체크박스 - 우측에 텍스트 있는 경우</strong>
+	<xmp>
+		<label class="check_type">
+			<input id="" class="" value="" type="checkbox" />
+			<span class="txt">아이디 저장</span>
+		</label> 
+	</xmp>
+
+	<strong class="guide_tit">라디오버튼</strong>
+	<xmp>
+		<span class="rdo_label">
+			<input class="i_radio" value="" name="rdo_tab" type="radio" />
+		</span><!-- rdo_label -->
+	</xmp>
+	
+	<strong class="guide_tit">라디오버튼 - 우측에 텍스트 있는 경우</strong>
+	<xmp>
+		<label class="rdo_label">
+			<input class="i_radio" value="" name="rdo_tab" type="radio" />
+			<span class="txt">신용카드</span>
+		</label><!-- rdo_label -->
+	</xmp>
+
+	<strong class="guide_tit">검색창</strong>
+	<xmp>
+		<article class="top_srh_cont">
+			<div class="top_srh_bx">
+				<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+				<input id="" class="top_srh_input" placeholder="검색을 원하는 상품명을 입력하세요." type="text" />
+				<a href="#none" class="btn_top_srh">검색</a>
+			</div><!-- top_srh_bx -->
+		</article><!-- top_srh_cont -->
+	</xmp>
+
+
+	
+
+	
+
+</div>
+<!-- //footer_wrap -->
+<script type="text/javascript">
+$(".guide_tit, .guide_tit01").each(function(){
+	var obj = $(this).next("xmp");
+	if(!obj.length) return;
+	var btn = '<p class="btn_code" style="float: right;"><a href="#" style="font-size: 13px; background-color: #666; color: #fff;">소스보기</a></p>';
+	var code = '<xmp class="code" style="display: none; overflow: hidden; overflow-x: auto; width: 100%; height: 1px; border: 1px solid #999; padding-bottom: 20px; background-color: #333; color: #fff;">'+obj.html()+'</xmp>';
+	$(this).append(btn);
+	$(this).after(code);
+	$(this).next().after(obj.html());
+});
+$(".btn_code a").click(function(){
+	var obj = $(this).parent().parent().next();
+	if(obj.is(":hidden")){
+		obj.show().height(obj[0].scrollHeight);
+	}else{
+		obj.hide();
+	}
+	return false;
+});
+</script>
+</body>
+</html>

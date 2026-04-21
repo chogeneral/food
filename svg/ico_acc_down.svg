@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 48.2 (47327) - http://www.bohemiancoding.com/sketch -->
+    <title>ic_down</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ic_down">
+            <g>
+                <rect id="bounce" x="0" y="0" width="24" height="24"></rect>
+                <path d="M9.57704367,18.9811828 C9.43564206,18.9811828 9.29386834,18.9278872 9.18521237,18.8216659 C8.96566777,18.6066326 8.963063,18.2550292 9.17925862,18.0362948 L14.6775485,12.4809601 L9.17925862,6.92562534 C8.963063,6.70726108 8.96566777,6.35565762 9.18521237,6.14062434 C9.40512908,5.92559106 9.7586331,5.92855193 9.97445661,6.14654608 L15.858624,12.0916055 C16.0722149,12.3077491 16.0722149,12.654171 15.858624,12.8703146 L9.97445661,18.8153741 C9.86542852,18.9256665 9.72105004,18.9811828 9.57704367,18.9811828" id="6A" fill="#999999" transform="translate(12.500000, 12.481183) rotate(-270.000000) translate(-12.500000, -12.481183) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

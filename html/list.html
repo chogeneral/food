@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="robots" content="noindex, nofollow"> 
+	<title>국선생</title>
+	<script src="../js/jquery-1.12.3.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/slick.js"></script>
+	<script src="../js/iscroll.js"></script>
+	<script src="../js/style.js"></script>
+	<link rel="stylesheet" href="../css/style.css">
+<style type="text/css">
+	#wrap{width: 1046px; margin: 0 auto; }
+	.q{font-size: 15px; font-weight: bold; color: #a90101; padding: 10px 0 0 0;}
+	.guide_tit{display: block; width: auto; padding: 0 0 0 10px; margin: 10px 0; height: 30px; line-height: 30px; background-color: #333; font-size: 14px; font-weight: bold; color: #fff;}
+	xmp{display: none;}
+	.lnb{position:static;}
+</style>
+</head>
+<body>
+
+<!-- wrap -->
+<div id="wrap">
+	<strong class="guide_tit">폼요소 목록</strong>
+	<xmp>
+		<ul class="login_lst">
+			<li>
+				<span class="input_type"><input id="" type="text" placeholder="이름"/></span>
+			</li>
+			<li>
+				<!-- 인풋박스 활성화시에 class명 .input_type에 class명 hover 삽입 -->
+				<span class="input_type hover">
+					<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+					<input id="" type="test" placeholder="비밀번호 8~16자리 영문,숫자 포함"/>
+				</span>
+			</li>
+			<li>
+				<div class="btn_form_bx">
+					<span class="input_type"><input id="" type="text" placeholder="휴대폰 번호 ('-'없이 입력)"/></span>
+					<a href="javascript:;" class="btn_gray btn_form">인증번호 발송</a>
+				</div>
+			</li>
+			<li>
+				<div class="btn_form_bx">
+					<span class="input_type"><input id="" type="text" placeholder="인증번호 입력"/></span>
+					<a href="javascript:;" class="btn_black01 btn_form">확인</a>
+				</div>
+			</li>
+		</ul><!-- login_lst -->
+	</xmp>
+
+	<strong class="guide_tit">글쓰기 목록</strong>
+	<xmp>
+		<article class="write_lst_cont">
+			<div class="write_bx">
+				<h3 class="write_tit">개인정보 입력</h3>
+				<ul class="write_lst">
+					<li>
+						<div class="form_input_bx">
+							<label for="id_input" class="write_lst_tit">아이디</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+							<div class="form_input">
+								<span class="input_type top_lst_form"><input id="id_input" type="text" /></span>
+								<span class="select_type">
+									<select>
+										<option>@naver.com</option>
+									</select>
+								</span>
+								<span class="form_info_txt">이미 가입된 아이디입니다.</span>
+							</div><!-- form_input -->
+						</div><!-- form_input_bx -->
+					</li>
+					<li>
+						<div class="form_input_bx">
+							<label for="id_pw01" class="write_lst_tit">비밀번호확인</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+							<div class="form_input">
+								<span class="input_type"><input id="id_pw01" type="password" placeholder="비밀번호확인"/></span>
+							</div><!-- form_input -->
+						</div><!-- form_input_bx -->
+					</li>
+					<li class="line">
+						<div class="form_input_bx">
+							<label for="id_name" class="write_lst_tit">이름</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+							<div class="form_input">
+								<span class="input_type"><input id="id_name" type="text" /></span>
+							</div><!-- form_input -->
+						</div><!-- form_input_bx -->
+					</li>
+					<li>
+						<div class="form_input_bx">
+							<label for="id_phone" class="write_lst_tit">휴대폰 번호</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+							<div class="form_input">
+								<div class="btn_form_bx">
+									<span class="input_type"><input id="id_phone" type="text" placeholder="‘ - ‘없이 입력"/></span>
+									<a href="javascript:;" class="btn_gray btn_form">인증번호 발송</a>
+								</div>
+
+								<div class="btn_form_bx">
+									<span class="input_type"><input id="" type="text" placeholder="인증번호 입력"/></span>
+									<a href="javascript:;" class="btn_black01 btn_form">확인</a>
+								</div>
+							</div><!-- form_input -->
+						</div><!-- form_input_bx -->
+					</li>
+					<li>
+						<div class="form_input_bx">
+							<strong class="write_lst_tit">아이디</strong>
+							<div class="txt_info_bx">
+								abc@naver.com
+							</div>
+						</div><!-- form_input_bx -->
+					</li>
+					<li>
+						<div class="form_input_bx">
+							<strong class="write_lst_tit">주소</strong>
+							<div class="form_input">
+								<div class="btn_form_bx">
+									<div class="txt_info_bx">
+										(12345)
+									</div>
+									</span>
+									<a href="javascript:;" class="btn_gray btn_form">인증번호 발송</a>
+								</div>
+								<div class="write_add_txt">
+									<span class="add_txt">경기도 용인시 수지구 영동2로 251</span>
+									<span class="view_add_txt">영동 수지아파트 100동 901호</span>
+								</div><!-- write_add_txt -->
+							</div><!-- form_input -->
+						</div><!-- form_input_bx -->
+					</li><!-- form_input_bx -->
+				</ul><!-- write_lst -->
+			</div><!-- write_bx -->
+			<div class="write_bx">
+				<h3 class="write_tit">수신동의</h3>
+				<div class="send_terms_bx">
+					<div class="top_terms_bx">
+						<label class="check_type">
+							<input id="" value="" type="checkbox" class="all_check_bx"/>
+							<span class="txt">이벤트 광고 정보 알림 동의</span>
+						</label> 
+					</div><!-- top_terms_bx -->
+					<p class="send_terms_txt">수신동의를 하시면 국선생에서 제공하는 다양한 할인 혜택과 이벤트, 신상품 등의 정보를 만나실 수 있습니다.</p>
+					<p class="red_txt">주문 및 배송관련 SMS는 수신동의와 상관없이 자동 발송됩니다.</p>
+				</div><!-- send_terms_bx -->
+			</div><!-- write_bx -->
+			<div class="write_bx">
+				<h3 class="write_tit">회원탈퇴</h3>
+				<div class="withdrawal_bx">
+					<p class="withdrwal_txt">
+						국선생 서비스의 회원탈퇴를 하시면 국선생에서 <br />
+						제공하는 서비스를 이용하실 수 없습니다. <br /> 
+						회원탈퇴를 진행하시려면 하단의 회원탈퇴 버튼을 눌러주세요.
+					</p><!-- withdrwal_txt -->
+					<a href="#" class="btn_white04">회원탈퇴하기</a>
+				</div><!-- withdrawal_bx -->
+			</div><!-- write_bx -->
+			<div class="write_bx">
+				<h3 class="write_tit">이용약관</h3>
+				<div class="terms_lst_bx">
+					<div class="top_terms_bx">
+						<label class="check_type">
+							<input id="" value="" type="checkbox" />
+							<span class="txt">전체 동의</span>
+						</label> 
+					</div><!-- top_terms_bx -->
+					<ul class="terms_lst">
+						<li>
+							<label class="check_type">
+								<input id="" value="" type="checkbox" />
+								<span class="txt">서비스 이용<em class="red_txt">(필수)</em>
+							</label> 
+							<a href="" class="view_lnk">자세히 보기</a>
+						</li>
+						<li>
+							<label class="check_type">
+								<input id="" value="" type="checkbox" />
+								<span class="txt">개인정보 수집<em class="red_txt">(필수)</em>
+							</label> 
+							<a href="" class="view_lnk">자세히 보기</a>
+						</li>
+						<li>
+							<label class="check_type">
+								<input id="" value="" type="checkbox" />
+								<span class="txt">이벤트 광고 수신<em class="gray_txt">(선택)</em>
+							</label> 
+							<a href="" class="view_lnk">자세히 보기</a>
+						</li>
+					</ul><!-- terms_lst -->
+				</div><!-- terms_lst_bx -->
+			</div><!-- write_bx -->
+			<div class="write_bx">
+				<a href="#" class="btn_black">회원가입하기</a>
+			</div><!-- write_bx -->
+		</article><!-- write_lst_cont -->
+	</xmp>
+
+	<strong class="guide_tit">상품 목록</strong>
+	<xmp>
+		<article class="prd_lst_wrap">
+			<ul class="prd_lst">
+				<li>
+					<div class="prd_lnk">
+						<a href="App_Item_010.html" class="prd_img" ><img src="../images/thumnail.jpg" alt="" /></a>
+						<div class="info_rgt">
+							<div class="info_bx">
+								<a href="App_Item_010.html" class="info_lnk">
+									<strong class="prd_tit">[국, 찌개] 우삼겹 짬뽕탕</strong>
+									<p class="info_txt">우삼겹과 해물,야채를 직화로 볶아 불맛이 살아있는 진한 짬뽕탕</p>
+									<div class="pay_bx">
+										<span class="pay_txt">13,800</span><span class="won_txt">원</span>
+										<span class="sail_pay_txt">10,500원</span>
+									</div>
+								</a>
+								<!-- 장바구니에 상품에 담겨있을 경우 class명 .active 삽입 -->
+								<a href="App_Cart_010.html" class="btn_cart active"><span class="blind">장바구니 담기</span></a>
+							</div>
+						</div>
+					</div>
+				</li>
+				<li>
+					<div class="prd_lnk">
+						<a href="App_Item_010.html" class="prd_img" >
+							<!-- 상품없음 -->
+							<span class="bg_soldout"><span class="blind">상품없음</span></span>
+							<!-- //상품없음 -->
+							<img src="../images/thumnail.jpg" alt="" />
+						</a><!-- prd_img -->
+						<div class="info_rgt">
+							<div class="info_bx">
+								<a href="App_Item_010.html" class="info_lnk">
+									<strong class="prd_tit">[국, 찌개] 우삼겹 짬뽕탕우삼겹 짬뽕탕우삼겹 짬뽕탕</strong>
+									<p class="info_txt">우삼겹과 해물</p>
+									<div class="pay_bx">
+										<span class="pay_txt">13,800</span><span class="won_txt">원</span>
+										<span class="sail_pay_txt">10,500원</span>
+									</div>
+								</a>
+								<a href="App_Cart_010.html" class="btn_cart"><span class="blind">장바구니 담기</span></a>
+							</div>
+						</div>
+					</div>
+				</li>
+				<li>
+					<div class="prd_lnk">
+						<a href="App_Item_010.html" class="prd_img" ><img src="../images/thumnail.jpg" alt="" /></a>
+						<div class="info_rgt">
+							<div class="info_bx">
+								<a href="App_Item_010.html" class="info_lnk">
+									<strong class="prd_tit">[국, 찌개] 우삼겹 짬뽕탕</strong>
+									<p class="info_txt">우삼겹과 해물,야채를 직화로 볶아 불맛이 살아있는 진한 짬뽕탕</p>
+									<div class="pay_bx">
+										<span class="pay_txt">13,800</span><span class="won_txt">원</span>
+										<span class="sail_pay_txt">10,500원</span>
+									</div>
+								</a>
+								<!-- 장바구니에 상품에 담겨있을 경우 class명 .active 삽입 -->
+								<a href="App_Cart_010.html" class="btn_cart active"><span class="blind">장바구니 담기</span></a>
+							</div>
+						</div>
+					</div>
+				</li>
+				<li>
+					<div class="prd_lnk">
+						<a href="App_Item_010.html" class="prd_img" ><img src="../images/thumnail.jpg" alt="" /></a>
+						<div class="info_rgt">
+							<div class="info_bx">
+								<a href="App_Item_010.html" class="info_lnk">
+									<strong class="prd_tit">[국, 찌개] 우삼겹 짬뽕탕우삼겹 짬뽕탕우삼겹 짬뽕탕</strong>
+									<p class="info_txt">우삼겹과 해물</p>
+									<div class="pay_bx">
+										<span class="pay_txt">13,800</span><span class="won_txt">원</span>
+										<span class="sail_pay_txt">10,500원</span>
+									</div>
+								</a>
+								<a href="App_Cart_010.html" class="btn_cart"><span class="blind">장바구니 담기</span></a>
+							</div>
+						</div>
+					</div>
+				</li>
+				<li>
+					<div class="prd_lnk">
+						<a href="App_Item_010.html" class="prd_img" ><img src="../images/thumnail.jpg" alt="" /></a>
+						<div class="info_rgt">
+							<div class="info_bx">
+								<a href="App_Item_010.html" class="info_lnk">
+									<strong class="prd_tit">[국, 찌개] 우삼겹 짬뽕탕</strong>
+									<p class="info_txt">우삼겹과 해물,야채를 직화로 볶아 불맛이 살아있는 진한 짬뽕탕우삼겹과 해물,야채를 직화로 볶아 불맛이 살아있는 진한 짬뽕탕우삼겹과 해물,야채를 직화로 볶아 불맛이 살아있는 진한 짬뽕탕우삼겹과 해물,야채를 직화로 볶아 불맛이 살아있는 진한 짬뽕탕</p>
+									<div class="pay_bx">
+										<span class="pay_txt">13,800</span><span class="won_txt">원</span>
+										<span class="sail_pay_txt">10,500원</span>
+									</div>
+								</a>
+								<a href="App_Cart_010.html" class="btn_cart"><span class="blind">장바구니 담기</span></a>
+							</div>
+						</div>
+					</div>
+				</li>
+			</ul><!-- prd_lst -->
+		</article><!-- prd_lst_wrap -->
+	</xmp>
+
+	<strong class="guide_tit">상품 상세 목록</strong>
+	<xmp>
+		<ol class="view_lst_bx">
+			<li>
+				<article class="all_pay_info">
+					<ul class="pay_top_info">
+						<li>
+							<strong class="tit">상품금액</strong>
+							<span class="pay_txt">10,000원</span>
+						</li>
+						<li>
+							<strong class="tit">할인금액</strong>
+							<span class="pay_txt">-10,000원</span>
+						</li>
+						<li>
+							<strong class="tit">예상 적립금</strong>
+							<span class="pay_txt"><span class="blue_txt">212</span>원</span>
+						</li>
+						<li class="all_pay_li">
+							<strong class="tit">총 주문 금액</strong>
+							<span class="pay_txt"><span class="red_txt">212원</span></span>
+						</li>
+						<li class="order_pay_li">
+							<strong class="tit">배달주문시</strong>
+							<span class="pay_txt"><span class="red_txt">212원</span></span>
+						</li>
+					</ul><!-- pay_top_info -->
+				<article><!-- all_pay_info -->
+			</li>
+			<li>
+				<article class="cart_prd_info">
+					<dl class="cart_prd_txt">
+						<dt>배달정보</dt>
+						<dd>당일 배송 받은 국산 꼬막의 쫄깃한 식감을 살린 꼬막무침입니다. 쫄깃쫄깃 씹는 맛이 있도록 꼬막을 적당히 삶은 후 쎄프가 직업 만든 수제 양념 소스를 얹어 맛을 더했어요. 꼬막 특유의 감칠맛을 함께 느끼실 수 있도록 과한 양념은 하지 않았답니다.</dd>
+					</dl><!-- cart_prd_txt -->
+				<article><!-- all_pay_info -->
+			</li>
+			<li>
+				<article class="order_bx">
+					<h2 class="order_tit">1. 주문 상품</h2>
+					<ul class="thum_info_lst">
+						<li>
+							<div class="thum_info_bx">
+								<img src="../images/thumnail.jpg" alt="" class="prd_img">
+								<div class="prd_rgt_bx">
+									<strong class="prd_tit">[밑반찬] 호박볶음</strong>
+									<ul class="prd_info">
+										<li>
+											<strong class="tit">수랑</strong>
+											<span class="txt">1개</span>
+										</li>
+										<li>
+											<strong class="tit">금액</strong>
+											<span class="txt red_txt">3,900원</span>
+										</li>
+									</ul><!-- prd_info -->
+								</div><!-- prd_rgt_bx -->
+							</div><!-- thum_info_bx -->
+						</li>
+						<li>
+							<div class="thum_info_bx">
+								<img src="../images/thumnail.jpg" alt="" class="prd_img">
+								<div class="prd_rgt_bx">
+									<strong class="prd_tit">[밑반찬] 호박볶음호박볶음호박볶음호박볶음호박볶음호박볶음</strong>
+									<ul class="prd_info">
+										<li>
+											<strong class="tit">수랑</strong>
+											<span class="txt">1개</span>
+										</li>
+										<li>
+											<strong class="tit">금액</strong>
+											<span class="txt red_txt">3,900원</span>
+										</li>
+									</ul><!-- prd_info -->
+								</div><!-- prd_rgt_bx -->
+							</div><!-- thum_info_bx -->
+						</li>
+					</ul><!-- thum_info_lst -->
+					<div class="all_order_pay">
+						<strong class="tit">총 주문 금액</strong>
+						<span class="red_txt">7,600원</span>
+					</div><!-- all_order_pay -->
+				<article><!-- order_bx -->
+			</li>
+			<li>
+				<article class="order_bx">
+					<h2 class="order_tit">2. 픽업 가맹점 선택</h2>
+					<div class="shop_tab_bx">
+						<ul class="tab_lst">
+							<li><span class="tab_bx"><a href="javascript:;" class="on">이수점</a></span></li><!-- 활성화시에 class명 on -->
+							<li><span class="tab_bx"><a href="javascript:;">동탄점</a></span></li>
+							<li><span class="tab_bx"><a href="javascript:;">신천점</a></span></li>
+						</ul><!-- tab_lst -->
+						<div class="shop_info_bx">
+							<strong class="shop_tit">이수점</strong>
+							<ul class="shop_info_lst">
+								<li>
+									<strong class="tit">주소</strong>
+									<span class="txt">
+										서울특별시 동작구 동작대로29길 36서울특별시 동작구 동작대로29길 36서울특별시 동작구 동작대로29길 36
+									</span>
+								</li>
+								<li>
+									<strong class="tit">전화번호</strong>
+									<span class="txt">
+										02-111-1111
+									</span>
+								</li>
+							</ul><!-- shop_info_lst -->
+						</div><!-- shop_info_bx -->
+					</div><!-- shop_tab_bx -->
+				<article><!-- order_bx -->
+			</li>
+			<li>
+				<article class="order_bx">
+					<h2 class="order_tit">3. 픽업 시간 선택</h2>
+					<p class="pickup_info_txt">모든 상품은 선택하신 날짜의 오후 4시 이후부터 픽업 가능합니다.</p>
+					<div class="time_bx">
+						<a href="javascript:;" class="time_txt">
+							<span class="time"></span><input type="hidden" class="pickup_time" /> <!-- value값에 선택한 시간이 들어갑니다. -->
+							<span class="ico"><img src="../svg/ico_calender.svg" alt="시간선택"></span>
+						</a>
+					</div><!-- time_bx -->
+				<article><!-- order_bx -->
+			</li>
+			<li>
+				<article class="order_bx">
+					<h2 class="order_tit">4. 픽업 정보 입력</h2>
+				<article><!-- order_bx -->
+				<div class="pickup_write_bx">
+					<div class="pickuo_check_bx">
+						<label class="check_type">
+							<input id="" class="" value="" type="checkbox" />
+							<span class="txt">내정보 불러오기</span>
+						</label> <!-- check_type -->
+					</div><!-- pickuo_check_bx -->
+					<ul class="write_lst">
+						<li>
+							<div class="form_input_bx">
+								<label for="id_input" class="write_lst_tit">이름</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+								<div class="form_input">
+									<span class="input_type top_lst_form">
+										<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+										<input id="id_input" type="text" value="홍길동" />
+									</span>
+								</div><!-- form_input -->
+							</div><!-- form_input_bx -->
+						</li>
+						<li>
+							<div class="form_input_bx">
+								<label for="id_phon" class="write_lst_tit">휴대폰 번호</label><!-- 타이틀의 label 값과 각 form요소의 id값은 항상 매칭 되어야함 -->
+								<div class="form_input">
+									<span class="input_type">
+										<a href="javascript:;" class="reset_input"><span class="blind">인풋영역 초기화하기</span></a>
+										<input id="id_phon" type="text" value="011-1111-1111" />
+									</span>
+								</div><!-- form_input -->
+							</div><!-- form_input_bx -->
+						</li>
+					</ul>
+				</div><!-- pickup_write_bx -->
+			</li>
+			<li>
+				<article class="order_bx">
+					<h2 class="order_tit">3. 결제금액</h2>
+					<div class="payment_lst_bx">
+						<ul class="prd_btm_lst">
+							<li class="use_payment_li">
+								<strong class="lst_tit">총 보유 적립금</strong>
+								<div class="rgt_bx">
+									<span class="pay_txt blue_txt">3,800원</span>
+									<div class="use_input_bx">
+										<input id="" class="use_input" value="1,000 원" type="text" />
+										<a href="javascript:;" class="btn_use">전액 사용</a>
+									</div>
+									<span class="red_txt">1,000원 이상부터 100원 단위로 사용가능</span>
+								</div>
+							</li>
+							<li>
+								<strong class="lst_tit">총 주문 금액</strong>
+								<div class="rgt_bx">
+									<span class="pay_txt">3,800원</span>
+								</div>
+							</li>
+							<li>
+								<strong class="lst_tit">적립금 사용</strong>
+								<div class="rgt_bx">
+									<span class="pay_txt">-3,800원</span>
+								</div>
+							</li>
+							<li class="all_count_li">
+								<strong class="lst_tit">총 결제 금액</strong>
+								<div class="rgt_bx">
+									<span class="pay_txt red_txt">6,800원</span>
+								</div>
+							</li>
+						</ul>
+					</div><!-- payment_lst_bx -->
+				<article><!-- order_bx -->
+			</li>
+			<li>
+				<article class="order_bx">
+					<h2 class="order_tit">4. 결제방법 선택</h2>
+					<div class="bank_lst_bx">
+						<ul class="bank_rdo_lst">
+							<li>
+								<span class="rdo_bank">
+									<label class="bank_label">
+										<span class="bank_txt">하나</span>
+										<input id="" class="i_radio" name="bank_rdo" value="하나" type="radio" />
+									</label>
+								</span>
+							</li>
+							<li>
+								<span class="rdo_bank">
+									<label class="bank_label">
+										<span class="bank_txt">KB 국민</span>
+										<input id="" class="i_radio" name="bank_rdo" value="KB 국민" type="radio" />
+									</label>
+								</span>
+							</li>
+							<li>
+								<span class="rdo_bank">
+									<label class="bank_label">
+										<span class="bank_txt">우리</span>
+										<input id="" class="i_radio" name="bank_rdo" value="우리" type="radio" />
+									</label>
+								</span>
+							</li>
+							<li>
+								<span class="rdo_bank">
+									<label class="bank_label">
+										<span class="bank_txt">삼성</span>
+										<input id="" class="i_radio" name="bank_rdo" value="삼성" type="radio" />
+									</label>
+								</span>
+							</li>
+							<li>
+								<span class="rdo_bank">
+									<label class="bank_label">
+										<span class="bank_txt">현대</span>
+										<input id="" class="i_radio" name="bank_rdo" value="현대" type="radio" />
+									</label>
+								</span>
+							</li>
+							<li>
+								<span class="rdo_bank">
+									<label class="bank_label">
+										<span class="bank_txt">신한</span>
+										<input id="" class="i_radio" name="bank_rdo" value="신한" type="radio" />
+									</label>
+								</span>
+							</li>
+						</ul><!-- rdo_time_lst -->
+					</div><!-- payment_lst_bx -->
+				<article><!-- order_bx -->
+			</li>
+			<li>
+				<div class="btn_view_bx"><a href="App_Pay_010.html" class="btn_black02">픽업 주문하기</a></div>
+			</li>
+		</ol><!-- view_lst_bx -->
+	</xmp>
+	<strong class="guide_tit">게시판 목록</strong>
+	<xmp>
+		<ul class="board_lst">
+			<li>
+				<a href="App_CS_011.html">
+					<strong class="lst_tit">[공지] 국선생 회원 혜택 변경 안내</strong>
+					<span class="lst_date">2017.12.01(금) </span>
+				</a>
+			</li>
+			<li>
+				<a href="App_CS_011.html">
+					<strong class="lst_tit">[공지] 국선생 회원 혜택 변경 안내[공지] 국선생 회원 혜택 변경 안내[공지] 국선생 회원 혜택 변경 안내[공지] 국선생 회원 혜택 변경 안내[공지] 국선생 회원 혜택 변경 안내</strong>
+					<span class="lst_date">2017.12.01(금) </span>
+				</a>
+			</li>
+			<li>
+				<a href="App_CS_011.html">
+					<strong class="lst_tit">[공지] 국선생 회원 혜택 변경 안내</strong>
+					<span class="lst_date">2017.12.01(금) </span>
+				</a>
+			</li>
+		</ul><!-- board_lst -->
+	</xmp>
+	<strong class="guide_tit">게시판 상세</strong>
+	<xmp>
+		<section class="content">
+			<article class="board_view">
+				<div class="tit_bx">
+					<h2 class="view_tit">[공지] 국선생 회원 혜택 변경 안내 국선생 회원 혜택 변경 안내국선생 회원 혜택 변경 안내</h2>
+					<span class="view_date">2017.12.01(금) </span>
+				</div><!-- tit_bx -->
+				<div class="view_cont">
+					<p class="view_txt">국선생 회원 혜택이 변경되었습니다. 공지사항 참고해주세요. 국선생 회원 혜택이 변경되었습니다. 공지사항 참고해주세요.국선생 회원 혜택이 변경되었습니다. 공지사항 참고해주세요.</p>
+					<span class="view_img">
+						<img src="../images/main_list01_bg.png">
+					</span><!-- view_img -->
+				</div><!-- view_cont -->
+			</article><!-- board_view -->
+		</section><!-- content -->
+	</xmp>
+	<strong class="guide_tit">화살표있는 텍스트 링크</strong>
+	<xmp>
+		<article class="lnk_txt_lst">
+			<ul class="lnk_lst_bx">
+				<li><a href="App_Delivery_010.html">배달 주소 관리</a></li>
+				<li><a href="App_Lookup_010.html">주문/배달 내역 조회</a></li>
+				<li><a href="App_Lookup_020.html">취소/환불 내역 조회</a></li>
+			</ul><!-- lnk_lst_bx -->
+		</article><!-- lnk_txt_lst -->
+	</xmp>
+	<strong class="guide_tit">테이블 목록</strong>
+	<xmp>
+		<div class="table_lst_bx">
+			<table summary="적립금 내역" class="table_lst">
+				<caption>적립금 내역</caption>
+				<colgroup><col style="width:30%"/><col style="width:40%"/><col style="width:30%"/></colgroup>
+				<thead>
+					<tr>
+						<th scope="col">날짜</th>
+						<th scope="col">내용</th>
+						<th scope="col">적립/사용</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td class="td_lft">17.12.06</td>
+						<td class="td_lft">회원가입 적립</td>
+						<td class="td_rgt"><span class="red_txt">-1,000</span></td>
+					</tr>
+					<tr>
+						<td class="td_lft">17.12.06</td>
+						<td class="td_lft">구매 적립금</td>
+						<td class="td_rgt"><span class="blue_txt">2,000</span></td>
+					</tr>
+					<tr>
+						<td class="td_lft">17.12.06</td>
+						<td class="td_lft">회원가입 적립</td>
+						<td class="td_rgt"><span class="blue_txt">2,000</span></td>
+					</tr>
+				</tbody>
+			</table><!-- table_lst -->
+		</div><!-- table_lst_bx -->
+	</xmp>
+</div>
+<!-- //footer_wrap -->
+<script type="text/javascript">
+$(".guide_tit, .guide_tit01").each(function(){
+	var obj = $(this).next("xmp");
+	if(!obj.length) return;
+	var btn = '<p class="btn_code" style="float: right;"><a href="#" style="font-size: 13px; background-color: #666; color: #fff;">소스보기</a></p>';
+	var code = '<xmp class="code" style="display: none; overflow: hidden; overflow-x: auto; width: 100%; height: 1px; border: 1px solid #999; padding-bottom: 20px; background-color: #333; color: #fff;">'+obj.html()+'</xmp>';
+	$(this).append(btn);
+	$(this).after(code);
+	$(this).next().after(obj.html());
+});
+$(".btn_code a").click(function(){
+	var obj = $(this).parent().parent().next();
+	if(obj.is(":hidden")){
+		obj.show().height(obj[0].scrollHeight);
+	}else{
+		obj.hide();
+	}
+	return false;
+});
+</script>
+</body>
+</html>

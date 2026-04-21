@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 48.2 (47327) - http://www.bohemiancoding.com/sketch -->
+    <title>ic_search</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ic_search">
+            <g id="ic_search_black_24px">
+                <polygon id="bounce" points="0 0 24 0 24 24 0 24"></polygon>
+                <path d="M16.8184113,16.1858523 L22,21.367441 L21.367441,22 L16.1858523,16.8184113 C14.6797666,18.1745963 12.686275,19 10.5,19 C5.80557963,19 2,15.1944204 2,10.5 C2,5.80557963 5.80557963,2 10.5,2 C15.1944204,2 19,5.80557963 19,10.5 C19,12.686275 18.1745963,14.6797666 16.8184113,16.1858523 Z M10.5,18 C14.6421356,18 18,14.6421356 18,10.5 C18,6.35786438 14.6421356,3 10.5,3 C6.35786438,3 3,6.35786438 3,10.5 C3,14.6421356 6.35786438,18 10.5,18 Z" id="Combined-Shape" fill="#202020"></path>
+            </g>
+        </g>
+    </g>
+</svg>
